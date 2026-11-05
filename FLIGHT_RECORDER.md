@@ -2,6 +2,22 @@
 
 Chronological log of the portfolio quality pass. Newest session appended at top of each section.
 
+## 2026-11-05 — BioLegis and Ciências Elementares in the catalog; four cards refreshed
+
+David asked to list every site and project still missing and refresh the rest.
+Swept live *.davidluky.com hosts (13 answer), every wrangler.toml/hosting.json in
+the workspace and Codex folders, and `gh repo list davidluky` against
+`projects.ts`. Missing live sites: biolegis.davidluky.com (published today on
+Cloudflare) and ciencias.davidluky.com; both added with 1200x675 captures of the
+live home. updates.davidluky.com is The Room's updater endpoint, not a site.
+Refreshed from live sources: DigiPets (Play lists 0.1.191, updated 2026-11-05,
+"Atualização 199" notes), Mega Man X (34.48 % of X1 measured on the live site,
+reviewed 2026-11-04), PosOp (clinic web app published and partner clinic account
+created, per odonto-posop R23/R24), Alisson site (October texts, "O poeta
+sangra"). `npm audit fix` (lockfile only) cleared two new high advisories
+(undici, zod) that failed `audit:high`; `npm run verify` passed (72 tests, 13
+moderate left).
+
 ## 2026-10-21 — alisson2, Terraria ClaudeBuilder and flash cards in the catalog
 
 David noticed alisson2.davidluky.com was missing from the portfolio. Swept every

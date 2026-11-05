@@ -18,7 +18,7 @@ export const projectStories = [
       { title: copy('Find your next adventure', 'Sua próxima aventura'), body: copy('Explore regions, play minigames and take a quieter break in Focus Grove.', 'Explore regiões, jogue minigames e faça uma pausa mais tranquila no Bosque do Foco.') },
     ],
     statusTitle: copy('On Google Play', 'Na Google Play'),
-    statusBody: copy('The public listing shows version 0.1.150 and the Haunted Mansion update. Check the store for availability on your device.', 'A página pública lista a versão 0.1.150 e a atualização da Mansão Assombrada. Confira na loja a disponibilidade para seu aparelho.'),
+    statusBody: copy('The public listing shows version 0.1.191, updated on November 5, 2026, with a new Today screen, a weekly DigiDrop and a weekly Guardian Band challenge with a friends leaderboard. Check the store for availability on your device.', 'A página pública lista a versão 0.1.191, atualizada em 5 de novembro de 2026, com a nova tela Hoje, o DigiDrop semanal e o desafio semanal da Banda Guardiã com placar entre amigos. Confira na loja a disponibilidade para seu aparelho.'),
     next: copy('The next adventure chapter is being planned. Planned regions and the new update-history view are not announced as released here.', 'O próximo capítulo de aventuras está em planejamento. Regiões planejadas e a nova visualização do histórico de atualizações ainda não são anunciadas aqui como lançadas.'),
     gallery: [
       { src: '/projects/digipets-home-20261010.webp', alt: copy('DigiPets pet home with Flameko', 'Tela inicial do DigiPets com Flameko'), title: copy('Your daily companion', 'Sua companhia do dia a dia') },
@@ -68,7 +68,7 @@ export const projectStories = [
     ],
     statusTitle: copy('Demo v6 · provisional name', 'Demo v6 · nome provisório'),
     statusBody: copy('The public demonstration is available as “Dentist ↔ Paciente”. It uses fictional records and simulated notifications; it is not a patient-care service.', 'A demonstração pública está disponível como “Dentist ↔ Paciente”. Usa registros fictícios e notificações simuladas; não é um serviço de atendimento a pacientes.'),
-    next: copy('A real pilot still depends on clinic definitions, consent and record-retention decisions, production setup and validation on the clinic’s devices.', 'Um piloto real ainda depende das definições da clínica, do consentimento e da guarda dos registros, da configuração de produção e da validação nos aparelhos da clínica.'),
+    next: copy('The clinic web app is published and the partner clinic’s account is set up. Use with real patients still depends on the clinic validating it on its own devices.', 'O app web da clínica está publicado e a conta da clínica parceira foi criada. O uso com pacientes reais ainda depende da validação pela clínica nos próprios aparelhos.'),
     gallery: [],
     galleryCaption: copy('', ''),
     links: [

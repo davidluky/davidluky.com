@@ -1,5 +1,11 @@
 # Retro
 
+## 2026-11-27 — Beginner course coverage
+
+Give the student an entry point at the current chapter and keep a complete
+chapter map nearby. Each practice card should teach the mechanism, give a
+concrete board task and reveal the English model after an attempt.
+
 ## 2026-11-27 — Course hints and coverage
 
 Read the caption context around an exam reference before promoting a topic

@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Aulas do zero e treino oral por capítulo de engenharia nuclear.">
+  <meta name="theme-color" content="#12342e">
+  <title>EGMN 610 | Aulas do zero</title>
+  <link rel="stylesheet" href="/estudo/estudo.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LearningResource",
+      "name": "EGMN 610 | Aulas do zero",
+      "url": "https://davidluky.com/estudo/aulas/",
+      "inLanguage": ["pt-BR", "en"],
+      "learningResourceType": "Study guide"
+    }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main-content">Pular para o conteúdo principal</a>
+  <header>
+    <div class="wrap top">
+      <a class="course" href="/estudo/">EGMN 610 · Estudo</a>
+      <nav aria-label="Seções das aulas">
+        <a href="#cap-2">Começar pelo capítulo 2</a>
+        <a href="#capitulos">Todos os capítulos</a>
+        <a href="#treino">Treinar</a>
+        <a href="/estudo/#dicas">Dicas do professor</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main-content" tabindex="-1">
+    <div class="hero">
+      <div>
+        <p class="eyebrow">EGMN 610 · Prova oral</p>
+        <h1>Aulas do zero</h1>
+        <p>69 temas de estudo com explicação, prática no quadro e perguntas em inglês.</p>
+      </div>
+    </div>
+    <div class="start">
+      <strong>Está começando o capítulo 2?</strong> Abra <a href="#c2-fotons">fóton, frequência e intensidade</a>, passe a <a href="#c2-fotoeletrico">fotoelétrico</a> e a <a href="#c2-compton">Compton</a>. Depois, faça o <a href="#c2-raiosx">desenho do tubo</a>. Volte a relatividade e ondas de matéria na segunda passagem.
+    </div>
+    <section class="section" id="capitulos" aria-labelledby="chapters-title">
+      <h2 id="chapters-title">Escolha um capítulo</h2>
+      <p class="lead">Leia a explicação, faça o desenho ou a conta de memória e responda em inglês antes de abrir a resposta-modelo. Percorra os temas ensinados nos slides e nas gravações arquivadas. Para provas com pouco tempo, faça primeiro os quatro temas citados pelo professor.</p>
+      <ul class="lesson-index">
+        <li><a href="#cap-1"><span>1</span> Conceitos fundamentais</a></li>
+        <li><a href="#cap-2"><span>2</span> Física moderna</a></li>
+        <li><a href="#cap-3"><span>3</span> Modelos atômicos e nucleares</a></li>
+        <li><a href="#cap-4"><span>4</span> Energética nuclear</a></li>
+        <li><a href="#cap-5"><span>5</span> Decaimento radioativo</a></li>
+        <li><a href="#cap-6"><span>6</span> Reações nucleares binárias</a></li>
+        <li><a href="#cap-7"><span>7</span> Interações da radiação com a matéria</a></li>
+        <li><a href="#cap-8"><span>8</span> Detectores e medidas de radiação <small>extra</small></a></li>
+        <li><a href="#cap-9"><span>9</span> Dose e efeitos da radiação</a></li>
+        <li><a href="#cap-10"><span>10</span> Princípios de reatores</a></li>
+        <li><a href="#cap-11"><span>11</span> Reatores de potência</a></li>
+      </ul>
+    </section>
+    <section class="section" id="treino" aria-labelledby="practice-title">
+      <h2 id="practice-title">Treino por capítulo</h2>
+      <p class="lead">Escolha um capítulo ou misture os temas ensinados. Use até três minutos por pergunta. Comece pela conclusão em uma frase e use o restante para justificar, desenhar e rotular.</p>
+      <div id="practice-picker" class="practice-picker" hidden>
+        <label for="lesson-select">Capítulo</label>
+        <select id="lesson-select">
+          <option value="all">Temas ensinados · todos os capítulos</option>
+          <option value="1">Cap. 1 · Conceitos fundamentais</option>
+          <option value="2">Cap. 2 · Física moderna</option>
+          <option value="3">Cap. 3 · Modelos atômicos e nucleares</option>
+          <option value="4">Cap. 4 · Energética nuclear</option>
+          <option value="5">Cap. 5 · Decaimento radioativo</option>
+          <option value="6">Cap. 6 · Reações nucleares binárias</option>
+          <option value="7">Cap. 7 · Interações da radiação com a matéria</option>
+          <option value="8">Cap. 8 · Detectores e medidas de radiação (extra)</option>
+          <option value="9">Cap. 9 · Dose e efeitos da radiação</option>
+          <option value="10">Cap. 10 · Princípios de reatores</option>
+          <option value="11">Cap. 11 · Reatores de potência</option>
+        </select>
+        <button type="button" class="light-button" id="lesson-shuffle">Sortear até quatro perguntas</button>
+      </div>
+      <div class="practice" id="lesson-round" hidden>
+        <div>
+          <p class="sim-position" id="lesson-position" role="status"></p>
+          <h3 class="question" id="lesson-question" lang="en" tabindex="-1"></h3>
+          <details id="lesson-reveal"><summary>Conferir depois de responder</summary><p id="lesson-answer" lang="en"></p></details>
+          <div class="sim-controls">
+            <button type="button" class="secondary" id="lesson-back">Anterior</button>
+            <button type="button" class="secondary" id="lesson-next">Próxima</button>
+            <a id="lesson-read" href="#capitulos">Rever a lição</a>
+          </div>
+          <p id="lesson-done" role="status" tabindex="-1" hidden>Rodada concluída. Refaça de memória a explicação mais difícil.</p>
+        </div>
+        <div class="timer" data-timer></div>
+      </div>
+      <noscript><p>Ative o JavaScript para o cronômetro e o sorteio. As perguntas e respostas estão em cada tema.</p></noscript>
+    </section>
+    <section class="section" id="aulas" aria-labelledby="lessons-title">
+      <h2 id="lessons-title">Lições e perguntas</h2>
+      <details class="lesson-chapter" id="cap-1">
+        <summary><span class="chapter">Capítulo 1</span> Conceitos fundamentais</summary>
+        <div class="chapter-body">
+          <p>Distinguir o que está dentro do átomo, ler a ficha de um núcleo e converter as unidades que aparecem em todo o curso.</p>
+          <p class="source-note">Shultis &amp; Faw 3ª ed., a partir da p. 24 do PDF. Lec01, PDF pp. 5–17. Gravação, 0:04:30–1:17:30.</p>
+          <p class="chapter-count">4 temas com pergunta em inglês</p>
+          <details class="lesson-card" id="c1-atomo" data-lesson data-chapter="1">
+            <summary>Átomo, núcleo e famílias de nuclídeos</summary>
+            <div class="lesson-body">
+              <p>O átomo tem um núcleo com prótons e nêutrons, cercado por elétrons. Em ¹⁴₆C, Z = 6 conta prótons, A = 14 conta prótons mais nêutrons, e N = A − Z = 8. Um átomo neutro tem seis elétrons. Isótopos compartilham Z, isótonos compartilham N, isóbaros compartilham A e isômeros nucleares compartilham Z e N com estados de energia nuclear diferentes.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Escreva ¹²₆C e ¹⁴₆C. Circule o 6 comum e calcule N para cada um. Acrescente ¹⁴₇N para mostrar um par de isóbaros.</p>
+              <p class="lesson-prompt" lang="en">Read the notation for carbon-14. What is the difference between an isotope, an isobar, an isotone and a nuclear isomer?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Carbon-14 has six protons, eight neutrons and, if neutral, six electrons. Isotopes share proton number, isobars share mass number, and isotones share neutron number. Nuclear isomers have the same proton and neutron counts but different nuclear energy states.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c1-atomo" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c1-unidades" data-lesson data-chapter="1">
+            <summary>eV, joule, unidade u e escalas</summary>
+            <div class="lesson-body">
+              <p>Um elétron-volt é a energia ganha por uma carga elementar ao atravessar 1 V. Vale 1,602 × 10⁻¹⁹ J. Os prefixos k, M e G multiplicam por 10³, 10⁶ e 10⁹. A unidade de massa atômica u é 1/12 da massa de um átomo neutro de carbono-12 em seu estado fundamental. Seu equivalente de repouso é 1 u·c² ≈ 931,5 MeV.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Converta 2 MeV em 2 × 10⁶ eV e em cerca de 3,20 × 10⁻¹³ J. Explique por que eV é energia, enquanto V é tensão.</p>
+              <p class="lesson-prompt" lang="en">Define an electron volt and the atomic mass unit. How do you turn a mass difference in u into energy in MeV?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">An electron volt is the energy a particle with one elementary charge gains through one volt. The atomic mass unit is one twelfth of the mass of a neutral carbon-12 atom in its ground state. Multiply a mass difference in u by about 931.5 MeV per u to find its energy equivalent.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c1-unidades" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c1-mol" data-lesson data-chapter="1">
+            <summary>Mol, massas médias e densidade de átomos</summary>
+            <div class="lesson-body">
+              <p>Um mol contém Nₐ ≈ 6,022 × 10²³ entidades. Se uma amostra tem 90% de átomos de massa 10 u e 10% de massa 11 u, sua massa média é 10,1 u. Em material puro, uma densidade de massa ρ em g/cm³ e uma massa molar M em g/mol dão N = ρNₐ/M átomos por cm³. Em uma molécula, multiplique a densidade molecular pelo número de átomos do elemento por molécula.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Para água com ρ ≈ 1 g/cm³ e M ≈ 18 g/mol, obtenha cerca de 3,35 × 10²² moléculas/cm³. Há dois átomos de H por molécula, então N do H é o dobro.</p>
+              <p class="lesson-prompt" lang="en">Why are the atomic mass in a periodic table and an isotope's mass number different? How do you find hydrogen number density in water?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Mass number counts nucleons in a particular nuclide. The tabulated atomic weight represents an isotope-abundance-weighted mass. Divide water density by molar mass, multiply by Avogadro's constant, and then multiply by two hydrogen atoms per molecule.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c1-mol" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c1-raio" data-lesson data-chapter="1">
+            <summary>Dimensão e densidade do núcleo</summary>
+            <div class="lesson-body">
+              <p>O núcleo é muito menor que o átomo. O modelo R ≈ r₀A¹ᐟ³, com r₀ ≈ 1,2 fm, diz que o raio cresce lentamente com o número de núcleons. Como o volume de uma esfera cresce com R³, o volume nuclear cresce aproximadamente com A. A massa também cresce com A, então a densidade média nuclear varia pouco nesse modelo.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Compare A = 8 com A = 64. O segundo tem 8 vezes mais núcleons, cerca de 2 vezes o raio e 8 vezes o volume.</p>
+              <p class="lesson-prompt" lang="en">Why is nuclear density roughly constant across nuclei?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Nuclear radius scales roughly as the cube root of mass number. The volume therefore scales approximately as mass number. Since the mass also grows approximately in proportion to mass number, the mass density is roughly constant.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c1-raio" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lesson-chapter" id="cap-2" open>
+        <summary><span class="chapter">Capítulo 2</span> Física moderna</summary>
+        <div class="chapter-body">
+          <p>Acompanhar separadamente o que acontece com a luz, o elétron e a energia. Use os exemplos numéricos para tirar a ideia da abstração.</p>
+          <p class="source-note">Shultis &amp; Faw 3ª ed., a partir da p. 42 do PDF. Lec02, PDF pp. 6–29. Gravações 1 e 2. Raios X revistos no quadro da Lec03, 0:01–0:10.</p>
+          <p class="chapter-count">7 temas com pergunta em inglês</p>
+          <details class="lesson-card" id="c2-relogio" data-lesson data-chapter="2">
+            <summary>Relatividade restrita e relógio de luz</summary>
+            <div class="lesson-body">
+              <p>O professor parte de referenciais inerciais, que se movem com velocidade constante. As leis da física têm a mesma forma neles e a velocidade da luz no vácuo é a mesma para todos. Um relógio de luz é um pulso que bate entre dois espelhos. Quem vê o relógio viajar vê o pulso percorrer uma diagonal maior à mesma velocidade c. Por isso Δt = γΔτ, com γ = 1/√(1 − v²/c²), e Δτ medido no relógio. Comprimentos paralelos ao movimento são contraídos no referencial em que o objeto se move.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe o pulso vertical no trem e diagonal visto da plataforma. Para v = 0,8c, γ = 5/3 e 3 s no relógio correspondem a 5 s na plataforma.</p>
+              <p class="lesson-prompt" lang="en">Explain time dilation with a light clock. What is proper time, and why does it matter which observer measures it?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Proper time is measured by the clock present at both events. In the moving-clock description, light follows a longer path at the same speed. The outside observer measures gamma times the proper interval. As v becomes small compared with c, gamma approaches one.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c2-relogio" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c2-energia" data-lesson data-chapter="2">
+            <summary>Energia de repouso, cinética e momento</summary>
+            <div class="lesson-body">
+              <p>Massa de repouso é a massa medida junto da partícula. Sua energia de repouso é E₀ = mc², a total é E = γmc² e a cinética é T = E − E₀. Para uma partícula com massa, E² = (pc)² + (mc²)². Para um fóton, E = pc. Use a versão clássica T ≈ ½mv² apenas quando a velocidade é muito menor que c.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Um elétron com mc² ≈ 0,511 MeV e T = 0,511 MeV tem E ≈ 1,022 MeV e γ = 2. Para achar p, escreva pc = √(E² − E₀²).</p>
+              <p class="lesson-prompt" lang="en">Distinguish rest energy, kinetic energy and total energy. How do you determine momentum in a relativistic problem?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Rest energy is mc squared. The total energy is gamma times the rest energy, and kinetic energy is the difference. Use E squared equals p squared c squared plus rest energy squared. A photon has zero rest mass and momentum E over c.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c2-energia" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c2-fotons" data-lesson data-chapter="2">
+            <summary>Fóton, frequência e intensidade</summary>
+            <div class="lesson-body">
+              <p>Um fóton é um pacote de luz. A energia de cada pacote é E = hν = hc/λ. A frequência ν conta oscilações por segundo e λ é a distância entre cristas. Em um feixe de uma frequência, intensidade maior significa mais energia chegando por área e por segundo, o que pode vir de mais fótons sem mudar a energia individual. Interferência é evidência do comportamento ondulatório.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe dois feixes, um com λ e outro com λ/2. Explique por que o segundo tem o dobro da energia por fóton. Trace uma dupla fenda para indicar a evidência de onda.</p>
+              <p class="lesson-prompt" lang="en">What is a photon? How do wavelength and intensity affect the energy carried by a single photon?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">A photon is a quantum of electromagnetic radiation. Its energy is proportional to frequency and inversely proportional to wavelength. At fixed frequency, a greater intensity can mean more photons per unit area per unit time. The energy of each photon stays the same.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c2-fotons" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c2-fotoeletrico" data-lesson data-chapter="2">
+            <summary>Fotoelétrico e potencial de freada</summary>
+            <div class="lesson-body">
+              <p>O metal segura o elétron pela função trabalho Φ. Um fóton pode ser absorvido e ejetar o elétron se hν ≥ Φ. Os elétrons mais rápidos saem com Tₘₐₓ = hν − Φ. Uma tensão Vₛ aplicada para freá-los mede essa energia por eVₛ = Tₘₐₓ. Acima do limiar, intensidade maior aumenta a taxa de emissão no modelo simples. A frequência muda a energia máxima.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Use fóton de 5 eV e Φ = 2 eV. Desenhe a seta de luz até o cátodo, um elétron saindo e uma tensão de freada de 3 V. Em um gráfico Tₘₐₓ × ν, marque o limiar Φ/h.</p>
+              <p class="lesson-prompt" lang="en">Draw the photoelectric experiment. What determines the stopping potential, and what changes if you raise the intensity at fixed frequency?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">The photon is absorbed and can eject an electron. The maximum kinetic energy is h times frequency minus the work function. The stopping voltage measures that maximum energy per unit charge. Above threshold, increasing intensity at fixed frequency mainly increases the number of emitted electrons.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c2-fotoeletrico" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c2-compton" data-lesson data-chapter="2">
+            <summary>Compton e conservação de energia e momento</summary>
+            <div class="lesson-body">
+              <p>No efeito Compton, o fóton transfere parte de sua energia e momento a um elétron. Um fóton espalhado continua, com comprimento de onda maior para um ângulo θ diferente de zero. Para um elétron inicialmente livre e parado, Δλ = (h/mₑc)(1 − cos θ). Em 0° a mudança é zero, em 90° vale h/mₑc e em 180° vale o dobro disso.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe o fóton entrando horizontalmente e o fóton espalhado a 90°. Marque θ entre os dois fótons e use uma terceira seta para o recuo do elétron.</p>
+              <p class="lesson-prompt" lang="en">Sketch Compton scattering. What happens to the photon and recoil electron, and why is the wavelength shift largest at 180 degrees?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Energy and momentum are shared between the scattered photon and the recoil electron. The photon loses energy for a nonzero scattering angle. The wavelength shift contains one minus cosine theta, which is largest at 180 degrees.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c2-compton" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c2-raiosx" data-lesson data-chapter="2">
+            <summary>Tubo de raios X e espectro</summary>
+            <div class="lesson-body">
+              <p>O filamento quente libera elétrons. A tensão os acelera pelo vácuo até um alvo metálico. O freamento próximo a núcleos dá um contínuo de energias. Se o impacto abre uma vaga interna, uma transição entre níveis do átomo dá um pico característico. A tensão põe um teto de eΔV na energia do fóton.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Copie o tubo original na seção de dicas. No gráfico de intensidade por energia, desenhe uma curva com picos estreitos e marque 60 keV no fim para uma tensão de 60 kV.</p>
+              <p><a href="/estudo/#raios-x">Ver o desenho do tubo</a></p>
+              <p class="lesson-prompt" lang="en">Draw an X-ray tube, sketch its spectrum, and explain the continuous part, the peaks and the high-energy cutoff.</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Thermionic emission supplies electrons, which accelerate to the anode. Deceleration in the target produces a bremsstrahlung continuum. Atomic shell transitions produce characteristic lines. The maximum photon energy is one elementary charge times the tube voltage.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c2-raiosx" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c2-quantica" data-lesson data-chapter="2">
+            <summary>Ondas de matéria, incerteza e Schrödinger</summary>
+            <div class="lesson-body">
+              <p>O elétron também pode difratar como uma onda. De Broglie associa λ = h/p a uma partícula de momento p. Se p dobra, λ cai à metade. Heisenberg escreve Δx Δp ≥ ℏ/2 para as dispersões de posição e momento. A equação de Schrödinger descreve a função de onda ψ, e |ψ|² dá a densidade de probabilidade de localização. Na gravação, a aplicação foi apresentada conceitualmente.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Esboce um pacote estreito em posição e outro mais largo. Indique qual precisa de uma distribuição mais larga de momentos. Não é necessário resolver a equação para explicar esses conceitos.</p>
+              <p class="lesson-prompt" lang="en">What does the de Broglie wavelength mean? How are uncertainty and the wave function related to the atomic picture?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">A particle with momentum p has an associated wavelength h over p. A state sharply localized in position must have a wider momentum distribution. The wave function describes the quantum state, and its squared magnitude gives position probability density.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c2-quantica" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lesson-chapter" id="cap-3">
+        <summary><span class="chapter">Capítulo 3</span> Modelos atômicos e nucleares</summary>
+        <div class="chapter-body">
+          <p>Usar o que observamos para escolher um modelo. Níveis dos elétrons explicam espectros. A estrutura do núcleo explica tendências de estabilidade.</p>
+          <p class="source-note">Shultis &amp; Faw 3ª ed., a partir da p. 77 do PDF. Lec03, PDF pp. 4–22 e gravação, 0:10–1:09.</p>
+          <p class="chapter-count">5 temas com pergunta em inglês</p>
+          <details class="lesson-card" id="c3-rutherford" data-lesson data-chapter="3">
+            <summary>O que Rutherford aprendeu com a folha de ouro</summary>
+            <div class="lesson-body">
+              <p>No modelo de Thomson, a carga positiva ocupa todo o átomo. Rutherford enviou partículas alfa, que têm carga positiva, contra uma folha fina. A maioria passou com pouco desvio, mas poucas voltaram em ângulos grandes. Esses raros desvios apontam para uma carga positiva concentrada em um núcleo muito pequeno.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe a fonte alfa, a folha e três trajetórias, duas quase retas e uma voltando. Aponte qual observação exigiu a mudança de modelo.</p>
+              <p class="lesson-prompt" lang="en">What did Rutherford observe, and why did those observations support a concentrated atomic nucleus?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Most alpha particles passed through or scattered only slightly, but a few were deflected through large angles. Those rare large deflections require a strong electric field concentrated in a small positively charged nucleus.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c3-rutherford" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c3-bohr" data-lesson data-chapter="3">
+            <summary>Bohr, ionização e linhas do hidrogênio</summary>
+            <div class="lesson-body">
+              <p>No modelo de Bohr para o hidrogênio, as energias permitidas são Eₙ ≈ −13,6 eV/n². O zero corresponde ao elétron livre, então o estado fundamental a −13,6 eV exige 13,6 eV para ionizar. Uma transição para baixo pode emitir um fóton de energia igual à diferença. De n = 2 para n = 1, a energia emitida é 10,2 eV. Transições que chegam a n = 1 formam a série de Lyman.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe E₁ = −13,6 eV, E₂ = −3,4 eV e a linha E = 0. Marque uma seta de emissão 2 → 1 e outra de ionização que chega ao contínuo.</p>
+              <p class="lesson-prompt" lang="en">Use an energy-level diagram to explain discrete hydrogen lines. What is the photon energy for the n = 2 to n = 1 transition?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Hydrogen has discrete bound energy levels. A downward transition can emit a photon with energy equal to the difference. The n equals two to n equals one transition emits about 10.2 electron volts.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c3-bohr" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c3-nucleo" data-lesson data-chapter="3">
+            <summary>Prótons, nêutrons e forças no núcleo</summary>
+            <div class="lesson-body">
+              <p>O modelo próton–nêutron explica por que a massa conta A enquanto a carga nuclear conta apenas Z. A força nuclear atrativa atua entre vizinhos a distâncias curtas. Prótons também se repelem eletricamente. Núcleos pesados estáveis tendem a ter mais nêutrons que prótons, porque aumentar apenas Z aumentaria a repulsão elétrica.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Faça um núcleo pequeno com Z = N. Para um núcleo pesado, esquematize por que adicionar nêutrons ajuda a ligação sem adicionar carga elétrica.</p>
+              <p class="lesson-prompt" lang="en">Why do heavier stable nuclei usually have more neutrons than protons?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Protons attract other nucleons through the short-range nuclear interaction and also repel one another electrically. More neutrons provide nuclear binding without adding electric repulsion. The stable neutron-to-proton ratio therefore tends to grow with mass number.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c3-nucleo" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c3-gota" data-lesson data-chapter="3">
+            <summary>Modelo de gota líquida e estrutura de camadas</summary>
+            <div class="lesson-body">
+              <p>A fórmula semiempírica descreve tendências médias da energia de ligação. Volume acrescenta ligação. Superfície diminui porque faltam vizinhos. Coulomb diminui pela repulsão entre prótons. Assimetria penaliza grandes desequilíbrios entre N e Z. Pareamento favorece núcleos par-par em relação aos ímpar-ímpar. Fechamentos de camada ajudam a explicar estabilidade extra local.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Escreva cinco termos e marque seus efeitos. Compare a vizinhança de um núcleon no centro com a de outro na superfície.</p>
+              <p class="lesson-prompt" lang="en">What does the liquid-drop model explain? Give the physical meaning of its five binding-energy contributions.</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">The volume contribution represents bulk binding. The surface term reduces it because surface nucleons have fewer neighbors. Coulomb repulsion and neutron-proton asymmetry reduce binding. Pairing favors even-even nuclei. Shell effects account for additional local deviations from the smooth trend.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c3-gota" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c3-carta" data-lesson data-chapter="3">
+            <summary>Carta de nuclídeos e caminhos para a estabilidade</summary>
+            <div class="lesson-body">
+              <p>Na carta usual com N horizontal e Z vertical, isótopos ficam na mesma linha de Z. Um excesso de nêutrons pode levar a β⁻, diminuindo N por 1 e aumentando Z por 1. Excesso de prótons pode levar a β⁺ ou captura eletrônica, na direção oposta. Alfa diminui N e Z em 2. Leia os eixos antes de usar as setas.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Marque um ponto (N,Z), desenhe as setas dos três modos e verifique que A fica constante em β e cai em 4 no alfa.</p>
+              <p class="lesson-prompt" lang="en">How do beta minus, beta plus or electron capture, and alpha decay move a nucleus on the chart of nuclides?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Beta minus converts a neutron to a proton. Beta plus or electron capture does the reverse. These moves preserve mass number. Alpha decay removes two protons and two neutrons, so mass number decreases by four.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c3-carta" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lesson-chapter" id="cap-4">
+        <summary><span class="chapter">Capítulo 4</span> Energética nuclear</summary>
+        <div class="chapter-body">
+          <p>Fazer a contabilidade das massas e explicar por que uma reação libera energia, precisa de energia ou fica proibida.</p>
+          <p class="source-note">Shultis &amp; Faw 3ª ed., a partir da p. 102 do PDF. Lec04, PDF pp. 4–18. Gravação, 0:26–1:20.</p>
+          <p class="chapter-count">4 temas com pergunta em inglês</p>
+          <details class="lesson-card" id="c4-ligacao" data-lesson data-chapter="4">
+            <summary>Defeito de massa e energia de ligação</summary>
+            <div class="lesson-body">
+              <p>Partículas livres separadas têm uma massa total maior que a do núcleo ligado. A diferença é Δm, e B = Δmc² é a energia necessária para separar o núcleo em núcleons livres. Para usar massas nucleares, some Z massas de próton e N de nêutron. Com massas atômicas neutras, usar Z massas de átomo de hidrogênio no lado separado compensa os elétrons, desprezando a pequena diferença de ligação eletrônica.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Para hélio-4, monte B = [2m(H) + 2mₙ − m(⁴He)]c². Um Δm de 0,0304 u corresponde a aproximadamente 28,3 MeV.</p>
+              <p class="lesson-prompt" lang="en">Explain mass defect and binding energy. Why may we use the mass of a hydrogen atom rather than a bare proton with atomic masses?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">The bound nucleus has less mass than its separated constituents. The mass difference times c squared is the binding energy. Using neutral hydrogen atoms accounts for the same number of electrons as the neutral product atom, up to a small electronic binding correction.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c4-ligacao" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c4-curva" data-lesson data-chapter="4">
+            <summary>Energia de ligação por núcleon e curva B/A</summary>
+            <div class="lesson-body">
+              <p>Dividir B pelo número de núcleons permite comparar núcleos de tamanhos diferentes. A curva sobe para núcleos leves, alcança uma região de máximo perto de ferro e níquel e desce lentamente em massas altas. Fusão leve ou fissão pesada pode produzir núcleos com ligação por núcleon maior. Para um dado conjunto de núcleons, isso pode reduzir a massa total e liberar energia.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Faça o gráfico de B/A contra A. Marque uma seta da esquerda para cima para fusão e outra da direita em direção ao centro para fissão.</p>
+              <p class="lesson-prompt" lang="en">Draw binding energy per nucleon versus mass number. How can both fission and fusion release energy?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Binding per nucleon rises rapidly at low mass number, peaks broadly near iron and nickel, and falls slowly for heavy nuclei. Some light-nucleus fusion reactions and heavy-nucleus fissions produce more tightly bound products, lowering total rest mass and releasing energy.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c4-curva" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c4-balanco" data-lesson data-chapter="4">
+            <summary>Conservação e valor Q</summary>
+            <div class="lesson-body">
+              <p>Antes da conta, balanceie carga e número de núcleons no tipo de reação em estudo. A reação também conserva energia total e momento. Q = (massa inicial total − massa final total)c². Se Q é positivo, há energia liberada. Se é negativo, a reação precisa de energia. Com alvo parado, parte da energia inicial pode ficar como movimento dos produtos, então o limiar pode exceder |Q|.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Escreva as duas somas de massa antes de substituir os valores. Exemplo: uma redução de 0,0020 u dá Q ≈ +1,86 MeV.</p>
+              <p class="lesson-prompt" lang="en">What does Q measure? Does a positive Q guarantee that a charged projectile can easily cause the reaction?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Q is the initial minus final rest energy. Positive Q means the reaction releases energy. A positively charged projectile may still face a Coulomb barrier, and reaction probability is a separate question.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c4-balanco" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c4-separacao" data-lesson data-chapter="4">
+            <summary>Energia de separação</summary>
+            <div class="lesson-body">
+              <p>A energia de separação de um nêutron é o mínimo para tirar um nêutron e deixar o núcleo residual no estado fundamental. Some as massas dos produtos e subtraia a massa do núcleo inicial. Como A cai em 1 e Z fica igual, os elétrons cancelam se usar massas de átomos neutros. A energia de separação também é a diferença entre as energias de ligação dos núcleos antes e depois.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Escreva ¹⁶O → ¹⁵O + n e monte Sₙ = [m(¹⁵O) + mₙ − m(¹⁶O)]c². Por que essa conta é −Q para a remoção?</p>
+              <p class="lesson-prompt" lang="en">Define neutron separation energy and explain how it differs from the total binding energy of a nucleus.</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Neutron separation energy is the energy needed to remove one neutron and leave the residual nucleus in its ground state. Total binding energy separates the entire nucleus into free nucleons. Separation is a particular reaction with a negative Q, whose magnitude is the separation energy.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c4-separacao" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lesson-chapter" id="cap-5">
+        <summary><span class="chapter">Capítulo 5</span> Decaimento radioativo</summary>
+        <div class="chapter-body">
+          <p>Identificar o que o núcleo emite, acompanhar energia e carga e prever como população e atividade mudam no tempo.</p>
+          <p class="source-note">Shultis &amp; Faw 3ª ed., a partir da p. 120 do PDF. Lec05, parte 1, PDF pp. 10–23. Parte 2, pp. 4–15 e gravações 2 e 3.</p>
+          <p class="chapter-count">6 temas com pergunta em inglês</p>
+          <details class="lesson-card" id="c5-alfa" data-lesson data-chapter="5">
+            <summary>Alfa, recuo e partilha de energia</summary>
+            <div class="lesson-body">
+              <p>Uma partícula alfa é um núcleo de hélio-4. No decaimento alfa, o pai perde dois prótons e dois nêutrons. Se o pai está em repouso, alfa e filha saem com momentos iguais em módulo e em direções opostas. Como T ≈ p²/2m, a alfa mais leve leva a maior parte do Q disponível. A energia de excitação da filha, se houver, reduz o que sobra para movimento.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Balanceie ²²⁶Ra → ²²²Rn + ⁴He. Desenhe duas setas opostas e escreva Tα + Tfilha = Q quando a filha sai no estado fundamental.</p>
+              <p class="lesson-prompt" lang="en">Write an alpha-decay reaction and explain why the alpha usually receives most of the kinetic energy.</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Alpha decay removes two protons and two neutrons. A parent initially at rest gives the two products equal and opposite momenta. At the same momentum, the lighter alpha has more kinetic energy.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c5-alfa" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c5-beta" data-lesson data-chapter="5">
+            <summary>Beta menos, beta mais e captura eletrônica</summary>
+            <div class="lesson-body">
+              <p>Em β⁻, um nêutron se torna próton e saem elétron e antineutrino. Em β⁺, um próton se torna nêutron e saem pósitron e neutrino. Na captura eletrônica, o núcleo captura um elétron orbital e emite neutrino. A permanece igual, Z sobe em β⁻ e cai nos outros dois. O espectro β é contínuo porque elétron ou pósitron e neutrino dividem a energia. Com massas atômicas neutras, β⁺ exige uma diferença de massa equivalente a mais de 2mₑc² para a transição ao estado fundamental.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Em uma tabela, anote o que entra, o que sai e como Z muda. Trace um espectro contínuo do beta com energia de extremidade e compare com a linha gama.</p>
+              <p class="lesson-prompt" lang="en">Compare beta minus, beta plus and electron capture. Why does the beta particle have a continuous energy spectrum?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Beta minus increases Z, while beta plus and electron capture decrease Z. All preserve A. The charged beta particle shares the available energy with a neutrino or antineutrino and recoil, so it does not leave with one fixed energy.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c5-beta" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c5-gama" data-lesson data-chapter="5">
+            <summary>Gama, conversão interna e emissão de núcleons</summary>
+            <div class="lesson-body">
+              <p>Um núcleo excitado pode perder energia emitindo um fóton gama. A e Z ficam iguais. Na conversão interna, o núcleo passa energia diretamente a um elétron ligado, que sai com energia aproximadamente igual à da transição menos sua energia de ligação. Uma vaga eletrônica depois pode gerar raios X característicos ou elétrons Auger. Se tiver energia suficiente para ejetar um próton ou nêutron, o núcleo pode mudar A.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe dois degraus nucleares e duas formas de desexcitar, uma seta γ e uma seta para um elétron de conversão. Mostre separadamente a vaga na camada atômica.</p>
+              <p class="lesson-prompt" lang="en">How do gamma emission and internal conversion differ? Can an X-ray follow either a nuclear or an atomic process?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Gamma emission releases nuclear transition energy as a photon. Internal conversion transfers it directly to a bound electron. The resulting atomic-shell vacancy may then produce a characteristic X-ray. The X-ray energy reflects atomic levels.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c5-gama" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c5-decaimento" data-lesson data-chapter="5">
+            <summary>Lei exponencial, meia-vida, atividade e vida média</summary>
+            <div class="lesson-body">
+              <p>Cada núcleo tem a mesma probabilidade de decair por unidade de tempo, λ. Assim, uma população sem produção obedece dN/dt = −λN e N(t) = N₀ exp(−λt). A atividade A(t) = λN(t) conta decaimentos por segundo em Bq. Meia-vida t½ = ln 2/λ é o tempo para ficar com metade. Vida média τ = 1/λ é a média dos tempos de espera e é maior que a meia-vida.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe a curva e marque N₀, N₀/2 e N₀/4. Se a atividade começa em 800 Bq, depois de três meias-vidas fica em 100 Bq.</p>
+              <p class="lesson-prompt" lang="en">Sketch radioactive decay. Distinguish activity from number of nuclei, and distinguish half-life from mean life.</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">The population declines exponentially. Activity is the decay rate, lambda times the number remaining. Half-life is ln two over lambda, and mean life is one over lambda. After three half-lives, one eighth of the initial population and activity remain.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c5-decaimento" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c5-ramos" data-lesson data-chapter="5">
+            <summary>Ramos de decaimento e produção constante</summary>
+            <div class="lesson-body">
+              <p>Se um mesmo pai tem vários modos, some as constantes parciais para obter λtotal. A fração do ramo i é λᵢ/λtotal. Se núcleos também chegam a uma taxa constante S, o balanço é dN/dt = S − λN. A população se aproxima de S/λ e a atividade se aproxima de S, porque a produção e a perda se equilibram.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe um pai com duas filhas e rótulos de 80% e 20%. Esboce A(t) partindo de zero e aproximando-se do platô S.</p>
+              <p class="lesson-prompt" lang="en">What is a branching fraction? Why does the activity of a continuously produced isotope approach a plateau?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">A branching fraction is a partial decay constant divided by the total decay constant. With constant production, activity grows until the decay rate equals the production rate. At saturation the activity equals the production rate.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c5-ramos" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c5-cadeias" data-lesson data-chapter="5">
+            <summary>Cadeias, equilíbrio secular e datação</summary>
+            <div class="lesson-body">
+              <p>Numa cadeia, a atividade do pai alimenta a filha e a própria filha perde núcleos ao decair. Quando a meia-vida do pai é muito maior que a da filha, a atividade da filha pode se aproximar da do pai após tempo suficiente, mesmo tendo menos núcleos. Na datação, compare atividade ou número restante com a referência inicial usando a lei exponencial. O método depende da história da amostra e de hipóteses sobre troca de material. U-238, U-235 e Th-232 dão exemplos de cadeias naturais.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe pai → filha → neta. Se a amostra tem um quarto do C-14 inicial, a idade no modelo simples é duas meias-vidas.</p>
+              <p class="lesson-prompt" lang="en">Explain secular equilibrium. How is the same exponential law used in radiocarbon dating?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">A long-lived parent supplies a shorter-lived daughter. After buildup, equal production and decay can make their activities approximately equal. In simple radiocarbon dating, infer elapsed time from the measured fraction remaining relative to an initial reference.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c5-cadeias" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lesson-chapter" id="cap-6">
+        <summary><span class="chapter">Capítulo 6</span> Reações nucleares binárias</summary>
+        <div class="chapter-body">
+          <p>Construir o desenho antes de calcular. Siga o projétil, as partículas de saída e a transferência de energia.</p>
+          <p class="source-note">Shultis &amp; Faw 3ª ed., a partir da p. 159 do PDF. Lec06, parte 1, PDF pp. 4–27. Parte 2, pp. 4–18. Gravações 1–3.</p>
+          <p class="chapter-count">6 temas com pergunta em inglês</p>
+          <details class="lesson-card" id="c6-notacao" data-lesson data-chapter="6">
+            <summary>Notação e mecanismos direto e composto</summary>
+            <div class="lesson-body">
+              <p>Em X(x,y)Y, x é o projétil, X o alvo, y a partícula emitida e Y o residual. Em uma reação direta, poucos núcleons interagem e o processo é rápido. Na reação de núcleo composto, projétil e alvo formam um sistema excitado que redistribui energia antes de decair por um canal permitido.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Traduza ¹⁴N(n,p)¹⁴C para uma equação, confira A e carga e desenhe dois caminhos, interação direta e estado intermediário.</p>
+              <p class="lesson-prompt" lang="en">Read the notation X(x,y)Y. How does a direct reaction differ from a compound-nucleus reaction?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">X is the target, x the incident particle, y the outgoing particle, and Y the residual nucleus. A direct reaction involves a fast interaction with a small part of the nucleus. A compound nucleus is an intermediate excited system that shares energy before decaying.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c6-notacao" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c6-limiar" data-lesson data-chapter="6">
+            <summary>Cinemática, limiar e barreira de Coulomb</summary>
+            <div class="lesson-body">
+              <p>Energia total e momento precisam fechar ao mesmo tempo. Para um alvo parado e Q negativo, no limiar os produtos saem juntos no referencial de laboratório, com o menor movimento compatível com o momento inicial. Para uma reação binária não relativística, Tₗᵢₘ ≈ |Q|(1 + mproj/malvo). Para projétil carregado há também repulsão Coulombiana. A barreira é uma escala de energia, pois tunelamento permite algumas reações abaixo dela.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Se Q = −2 MeV e o alvo tem 4 vezes a massa do projétil, obtenha Tₗᵢₘ ≈ 2,5 MeV. Marque num esboço a direção do momento que os produtos precisam levar.</p>
+              <p class="lesson-prompt" lang="en">Why does a laboratory reaction threshold generally exceed the magnitude of a negative Q? How is that different from the Coulomb barrier?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">The products must carry the incident momentum. At threshold, some kinetic energy remains in their common center-of-mass motion. A Coulomb barrier comes from electrostatic repulsion between charged nuclei and also affects the reaction probability.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c6-limiar" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c6-espalhamento" data-lesson data-chapter="6">
+            <summary>Espalhamento elástico, inelástico e moderação</summary>
+            <div class="lesson-body">
+              <p>No elástico, conserva-se a energia cinética total dos dois corpos. O nêutron pode perder parte dela para o recuo do alvo. No inelástico, parte vai para excitação interna e pode sair depois como radiação. Para espalhamento elástico em alvo de razão de massa A, a menor fração de energia que o nêutron pode manter é α = [(A − 1)/(A + 1)]². Núcleos leves conseguem retirar mais energia por colisão.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Compare A = 1, que permite α = 0, com A = 12, que dá α ≈ 0,72. Desenhe as duas colisões sem supor que toda colisão chega ao máximo de transferência.</p>
+              <p class="lesson-prompt" lang="en">Why is hydrogen effective at slowing neutrons? Compare elastic and inelastic scattering.</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">A neutron can transfer a large fraction of its energy to a target of similar mass. Elastic scattering conserves total kinetic energy while redistributing it. Inelastic scattering also uses energy to excite the target.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c6-espalhamento" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c6-colisoes" data-lesson data-chapter="6">
+            <summary>Decremento logarítmico e número de colisões</summary>
+            <div class="lesson-body">
+              <p>Cada colisão costuma reduzir a energia por uma fração, então é natural usar o logaritmo da razão Eantes/Edepois. O decremento logarítmico médio ξ é a média dessa redução logarítmica por colisão. Para um moderador idealizado com ξ constante, a estimativa é n ≈ ln(Einicial/Efinal)/ξ. É um valor médio, porque os ângulos e as perdas variam.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Para um fator 1000 na redução e ξ = 1, n ≈ ln 1000 ≈ 6,9. Use a mesma unidade para as duas energias.</p>
+              <p class="lesson-prompt" lang="en">What is the average logarithmic energy decrement? How is it used to estimate the number of moderating collisions?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Xi is the average logarithmic reduction in neutron energy per collision. Divide the logarithm of the initial-to-final energy ratio by xi. It is an estimate because energy loss varies among individual collisions.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c6-colisoes" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c6-captura" data-lesson data-chapter="6">
+            <summary>Captura e os termos físsil, fissionável e fértil</summary>
+            <div class="lesson-body">
+              <p>Na captura radiativa, o núcleo absorve o nêutron e perde energia geralmente por gama. Na fissão, o núcleo se divide em fragmentos e libera nêutrons e energia. Físsil designa material capaz de fissionar com nêutrons térmicos em uma reação em cadeia. Fissionável é a categoria mais ampla, que também inclui casos que exigem nêutrons rápidos. Fértil pode dar origem a um nuclídeo físsil após captura e decaimento.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Faça três ramos saindo do encontro nêutron–núcleo: espalhamento, captura com γ e fissão com fragmentos. Diga onde o nêutron inicial termina em cada ramo.</p>
+              <p class="lesson-prompt" lang="en">Distinguish neutron capture from fission, and distinguish fissile, fissionable and fertile.</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Radiative capture absorbs a neutron and emits gamma radiation. Fission splits the nucleus and may yield additional neutrons. Fissile material can sustain fission with thermal neutrons. Fissionable is broader, and fertile material can be converted into fissile material.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c6-captura" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c6-energia" data-lesson data-chapter="6">
+            <summary>Energia de fissão, potência, calor residual e fusão</summary>
+            <div class="lesson-body">
+              <p>Uma fissão libera energia da ordem de 200 MeV, sobretudo como movimento dos fragmentos. A potência térmica é taxa de fissões vezes energia recuperável por fissão. Parte do calor continua depois do desligamento porque produtos de fissão ainda decaem. Nêutrons atrasados de alguns precursores são importantes separadamente para a dinâmica da cadeia. Na fusão, núcleos leves se unem e a repulsão Coulombiana dificulta a aproximação. Alta temperatura e tunelamento explicam por que fusão pode ocorrer.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Converta 200 MeV para cerca de 3,20 × 10⁻¹¹ J. Para 1 MW térmico, a estimativa é 3,1 × 10¹⁶ fissões/s. Esboce a potência residual diminuindo depois do desligamento.</p>
+              <p class="lesson-prompt" lang="en">Where does fission energy go, and why does a shut-down reactor still produce heat? Why is light-nucleus fusion difficult?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Most fission energy starts as kinetic energy of the fragments. Radioactive fission products keep releasing decay heat after the chain reaction stops. Fusion of positively charged nuclei is difficult because they repel before getting close enough for the nuclear force.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c6-energia" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lesson-chapter" id="cap-7">
+        <summary><span class="chapter">Capítulo 7</span> Interações da radiação com a matéria</summary>
+        <div class="chapter-body">
+          <p>Contar o que chega, o que interage e o que sai. Essa é a ponte entre a física do fóton, blindagem e dose.</p>
+          <p class="source-note">Shultis &amp; Faw 3ª ed., a partir da p. 201 do PDF. Lec07, parte 1, PDF pp. 4–22. Parte 2, pp. 4–27. Gravações 1–3 e Lec09, 48:16–49:30.</p>
+          <p class="chapter-count">7 temas com pergunta em inglês</p>
+          <details class="lesson-card" id="c7-ionizacao" data-lesson data-chapter="7">
+            <summary>Ionização direta e indireta</summary>
+            <div class="lesson-body">
+              <p>Ionizar é arrancar um elétron de um átomo. Partículas carregadas podem transferir energia a elétrons por interações elétricas. Fótons e nêutrons são neutros. Podem gerar partículas carregadas secundárias, como fotoelétrons e prótons de recuo, que por sua vez ionizam o meio.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe duas cadeias, alfa → ionizações e fóton → elétron → ionizações. Dê um exemplo de secundário produzido por um nêutron.</p>
+              <p class="lesson-prompt" lang="en">Why are photons and neutrons called indirectly ionizing radiation?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Photons and neutrons have no electric charge. Their interactions can produce charged secondary particles. Those secondaries deposit energy and produce ionization along their tracks.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c7-ionizacao" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c7-tres" data-lesson data-chapter="7">
+            <summary>Fotoelétrico, Compton e pares no mesmo quadro</summary>
+            <div class="lesson-body">
+              <p>No fotoelétrico o fóton é absorvido e sai um elétron. Em Compton saem um elétron de recuo e um fóton espalhado. Na produção de pares, o fóton se converte em elétron e pósitron perto de um núcleo, com limiar nominal de 1,022 MeV. O pósitron depois pode aniquilar com um elétron, com dois fótons de cerca de 511 keV se o par estiver praticamente em repouso. Fotoelétrico costuma favorecer energias mais baixas e Z alto. As regiões de domínio dependem de energia e material.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Faça três linhas lado a lado com setas. Em cada uma marque o destino do fóton inicial e os produtos carregados. Compare essa folha com a lição das dicas.</p>
+              <p><a href="/estudo/#fotons">Ver as três interações na lição das dicas</a></p>
+              <p class="lesson-prompt" lang="en">Draw the three photon interactions that produce charged secondaries. In which cases does the original photon disappear?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">The original photon is absorbed in the photoelectric effect and in pair production. Photoelectric absorption ejects an electron. Pair production gives an electron and a positron. In Compton scattering, a recoil electron and a scattered photon emerge.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c7-tres" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c7-secao" data-lesson data-chapter="7">
+            <summary>Seção de choque e caminho livre médio</summary>
+            <div class="lesson-body">
+              <p>A seção microscópica σ descreve a probabilidade relativa de uma interação em um alvo individual e tem dimensão de área. Um barn vale 10⁻²⁴ cm². A seção macroscópica Σ = Nσ tem dimensão de inverso de comprimento e expressa a chance de interação por distância em um meio. Para meio homogêneo, a distância média até a interação é 1/Σtotal. Em uma mistura, some Nᵢσᵢ.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Monte a conta de unidades. Se N = 2 × 10²² cm⁻³ e σ = 5 barns, Σ = 0,10 cm⁻¹ e o caminho livre médio é 10 cm.</p>
+              <p class="lesson-prompt" lang="en">What is the difference between microscopic and macroscopic cross section? How do you estimate mean free path?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Microscopic cross section has units of area per target. Multiplying by target number density gives the macroscopic cross section, an interaction probability per unit distance. The reciprocal of the total macroscopic cross section gives the mean free path.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c7-secao" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c7-atenuacao" data-lesson data-chapter="7">
+            <summary>Atenuação, meia-espessura, mistura e buildup</summary>
+            <div class="lesson-body">
+              <p>Para feixe estreito e monoenergético, cada camada fina retira uma fração proporcional à intensidade que chega. Isso dá I = I₀ exp(−μx) e meia-espessura ln 2/μ. Para camadas sucessivas, some μᵢxᵢ no expoente. Em misturas, o coeficiente mássico μ/ρ usa frações em massa. Em feixe amplo, fótons espalhados podem atingir o detector e aumentar sua leitura em relação ao feixe primário. Esse efeito é o buildup.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Escreva dI = −μI dx e mostre que três meias-espessuras dão I/I₀ = 1/8. Para remover 99%, o quociente restante é 0,01.</p>
+              <p class="lesson-prompt" lang="en">Derive the narrow-beam attenuation law and explain half-value layer. Why can a broad-beam measurement give a higher detector response?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">The loss over a small thickness is proportional to the intensity and to thickness. Integration gives exponential attenuation. One half-value layer reduces the primary beam by half. In broad geometry, scattered radiation can also reach the detector.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c7-atenuacao" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c7-fluxo" data-lesson data-chapter="7">
+            <summary>Fluxo, corrente, fonte pontual e taxa de reação</summary>
+            <div class="lesson-body">
+              <p>Fluxo escalar φ = nv para n partículas por volume a uma velocidade v. Ele soma contribuições de todas as direções. Corrente leva em conta a direção e pode dar zero em um campo isotrópico com fluxo diferente de zero. Para uma fonte pontual isotrópica de intensidade S sem absorção, a taxa se distribui sobre área 4πr². A taxa de reação por volume é Σφ para um grupo de energia.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe duas esferas em volta da fonte. Dobrar r dá um quarto do fluxo. Multiplique φ em cm⁻² s⁻¹ por Σ em cm⁻¹ para obter a taxa em cm⁻³ s⁻¹.</p>
+              <p class="lesson-prompt" lang="en">Compare flux and current. Why does an isotropic point source give an inverse-square law, and how does flux enter a reaction rate?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Scalar flux adds particle traffic from all directions, while current is directional. A point source spreads its emission over a sphere whose area grows as radius squared. The reaction rate density is macroscopic cross section times flux for a single energy group.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c7-fluxo" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c7-alcance" data-lesson data-chapter="7">
+            <summary>Poder de frenagem, alcance e pico de Bragg</summary>
+            <div class="lesson-body">
+              <p>O poder de frenagem é −dE/dx, a perda média de energia por distância. Pode vir de colisões que excitam ou ionizam átomos e de emissão radiativa, como bremsstrahlung. O alcance CSDA estima a distância total percorrida ao tratar perdas como contínuas. O alcance projetado mede o avanço em uma direção. Prótons e íons podem depositar energia mais intensamente perto do fim do percurso, formando o pico de Bragg.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Faça um gráfico qualitativo de energia depositada por profundidade para um feixe de prótons. Marque o pico perto do final. Compare o caminho sinuoso de um elétron com sua projeção.</p>
+              <p class="lesson-prompt" lang="en">What is stopping power? Distinguish collisional from radiative loss and explain the Bragg peak.</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Stopping power is mean energy loss per distance. Collisional losses mainly excite or ionize the medium, whereas radiative losses include bremsstrahlung. A charged ion often deposits more energy per distance as it slows near the end of its range.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c7-alcance" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c7-relaxamento" data-lesson data-chapter="7">
+            <summary>Elétron Auger, raios X e aniquilação</summary>
+            <div class="lesson-body">
+              <p>Uma vaga numa camada interna pode ser preenchida por um elétron externo. A energia pode sair como raio X característico ou ser transferida a outro elétron, que sai como elétron Auger. Esses são produtos do rearranjo atômico. Já os fótons de 511 keV usados como referência em PET vêm da aniquilação do pósitron, um mecanismo diferente.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe três níveis e duas saídas alternativas da mesma vaga, fóton ou outro elétron. Ao lado desenhe um pósitron encontrando um elétron.</p>
+              <p class="lesson-prompt" lang="en">How are an Auger electron, a characteristic X-ray and an annihilation photon produced?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">An atomic vacancy can be filled with emission of a characteristic X-ray or with energy transfer to an Auger electron. An annihilation photon comes from a positron and electron annihilating, a distinct process.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c7-relaxamento" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lesson-chapter" id="cap-8">
+        <summary><span class="chapter">Capítulo 8 · extra</span> Detectores e medidas de radiação</summary>
+        <div class="chapter-body">
+          <p>Leitura extra. O professor disse que o capítulo 8 ficaria fora das aulas. Use estes cartões se quiser entender instrumentos que aparecem nos outros capítulos.</p>
+          <p class="source-note">Shultis &amp; Faw 3ª ed., a partir da p. 244 do PDF. Shultis &amp; Faw, 3ª ed., cap. 8. Escopo das aulas: Lec10, parte 1, 15:00.</p>
+          <p class="chapter-count">3 temas com pergunta em inglês</p>
+          <details class="lesson-card" id="c8-gas" data-lesson data-chapter="8">
+            <summary>Detectores a gás, cintiladores e semicondutores</summary>
+            <div class="lesson-body">
+              <p>Num detector a gás, a radiação cria pares íon–elétron e o campo elétrico coleta a carga. Com ganho proporcional, a avalanche aumenta o sinal preservando informação sobre a ionização inicial. No Geiger-Müller o pulso grande serve para contar, com pouca informação de energia. Cintiladores convertem energia depositada em luz, e semicondutores coletam pares elétron–lacuna.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe três cadeias de conversão: gás → carga, cintilador → luz → pulso e semicondutor → pares → pulso.</p>
+              <p class="lesson-prompt" lang="en">How do gas, scintillation and semiconductor detectors turn radiation into a measurable signal?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Gas detectors collect charge created by ionization, sometimes with gas multiplication. Scintillators produce light that a photodetector converts into a pulse. Semiconductors collect electron-hole pairs.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c8-gas" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c8-eficiencia" data-lesson data-chapter="8">
+            <summary>Eficiência, geometria, fundo e tempo morto</summary>
+            <div class="lesson-body">
+              <p>Eficiência é a fração que o sistema registra. A eficiência absoluta conta todos os eventos emitidos pela fonte. A intrínseca conta os que chegam ao detector. Subtraia o fundo usando taxas ou tempos de contagem compatíveis. Tempo morto é a janela após um evento em que outro evento pode ser perdido. Em alta taxa, medir menos contagens pode ser um efeito do instrumento.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Uma fonte emite 1000 partículas, 200 atingem o detector e 100 geram contagens. Calcule 10% de eficiência absoluta e 50% de intrínseca.</p>
+              <p class="lesson-prompt" lang="en">Distinguish intrinsic from absolute efficiency. Why can a detector underestimate a high event rate?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Intrinsic efficiency is the detected fraction of events reaching the detector. Absolute efficiency includes geometry and refers to events emitted by the source. Events arriving during detector dead time may be missed.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c8-eficiencia" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c8-resolucao" data-lesson data-chapter="8">
+            <summary>Estatística, espectro e resolução</summary>
+            <div class="lesson-body">
+              <p>Um espectro conta pulsos por faixa de energia depositada. Calibração liga a altura de pulso à energia. Em contagem Poisson ideal, a incerteza de N contagens é cerca de √N e a fração é 1/√N. Resolução é a largura do pico em relação à sua energia, frequentemente FWHM/E. Um pico mais estreito separa melhor linhas vizinhas.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Compare 100 com 10.000 contagens: incerteza relativa de cerca de 10% e 1%. Desenhe dois picos estreitos e depois alargue-os até quase se misturarem.</p>
+              <p class="lesson-prompt" lang="en">What is the difference between counting and spectroscopy? How do counting uncertainty and energy resolution answer different questions?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Counting estimates how many events occurred. Spectroscopy uses pulse heights to infer deposited energies. Counting uncertainty describes fluctuations in event totals. Energy resolution describes how broadly a nominally monoenergetic response is spread.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c8-resolucao" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lesson-chapter" id="cap-9">
+        <summary><span class="chapter">Capítulo 9</span> Dose e efeitos da radiação</summary>
+        <div class="chapter-body">
+          <p>Rastrear a energia do fóton até a matéria e separar medidas físicas em Gy das quantidades ponderadas em Sv.</p>
+          <p class="source-note">Shultis &amp; Faw 3ª ed., a partir da p. 293 do PDF. Lec09, gravação 48:16–1:14:50. Reações teciduais e proteção são contexto do cap. 9 do Shultis &amp; Faw.</p>
+          <p class="chapter-count">5 temas com pergunta em inglês</p>
+          <details class="lesson-card" id="c9-dose" data-lesson data-chapter="9">
+            <summary>Exposição, kerma e dose absorvida</summary>
+            <div class="lesson-body">
+              <p>Exposição mede carga de íons de um sinal gerada por raios X ou gama no ar, por unidade de massa de ar, em C/kg. Kerma é a energia cinética inicial repassada por radiação neutra às partículas carregadas por unidade de massa. Dose absorvida é a energia efetivamente depositada por unidade de massa. Kerma e dose usam Gy = J/kg. Uma partícula pode carregar energia para fora da região em que nasceu, então as duas quantidades podem diferir.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe um volume e um fóton que cria um elétron lá dentro. Trace o elétron saindo do volume. Marque transferência no primeiro ponto e deposição ao longo do caminho.</p>
+              <p class="lesson-prompt" lang="en">Compare exposure, kerma and absorbed dose. Why can kerma and absorbed dose differ even though both use gray?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Exposure measures ion charge produced in air by photons per unit mass. Kerma counts initial energy transferred to charged particles by indirectly ionizing radiation. Absorbed dose counts energy deposited per unit mass. The charged particles can transport energy across the region's boundary.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c9-dose" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c9-peso" data-lesson data-chapter="9">
+            <summary>Dose equivalente e efetiva, passo a passo</summary>
+            <div class="lesson-body">
+              <p>Para um tecido T, Hₜ = soma de wᵣDₜ,ᵣ. Primeiro se pesa cada parcela de dose absorvida pelo tipo de radiação. Depois E = soma de wₜHₜ, que pesa a contribuição de cada tecido. As duas quantidades ponderadas usam Sv. O fator de qualidade Q de certas grandezas operacionais é distinto do valor Q de reações e do fator de ponderação wᵣ. Nenhum deles é a energia depositada em si.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Use um exemplo didático: 2 mGy em um tecido com wᵣ = 1 dá 2 mSv de dose equivalente. Se wₜ = 0,12 e só esse tecido contribui, sua parcela da dose efetiva é 0,24 mSv.</p>
+              <p class="lesson-prompt" lang="en">Define absorbed, equivalent and effective dose. Which weights describe radiation type and which describe tissue contribution?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Absorbed dose is deposited energy per unit mass in gray. Equivalent dose uses radiation weighting factors in a tissue. Effective dose sums those equivalent doses with tissue weights. The weighted quantities are expressed in sievert.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c9-peso" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c9-unidades" data-lesson data-chapter="9">
+            <summary>Quatro unidades que costumam ser confundidas</summary>
+            <div class="lesson-body">
+              <p>Bq conta decaimentos por segundo. Gy mede energia por massa. Sv é a unidade de grandezas de proteção ponderadas. C/kg é unidade de exposição. Nas unidades antigas, 1 Gy = 100 rad e 1 Sv = 100 rem. Atividade sozinha não dá dose: é preciso conhecer a radiação, a geometria, a duração e a deposição de energia.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Faça uma linha de quatro caixas: fonte (Bq), fóton no ar (C/kg), energia no tecido (Gy), contribuição ponderada (Sv). Converta 0,02 Gy em 2 rad.</p>
+              <p class="lesson-prompt" lang="en">Why can't a measurement in becquerels be converted directly to millisieverts?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">A becquerel is one decay per second, not dose. Dose depends on the emitted radiation, energy, geometry, exposure time and absorption. Sievert also includes the relevant protection weighting.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c9-unidades" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c9-biologia" data-lesson data-chapter="9">
+            <summary>Ionização, dano biológico e duas categorias de efeito</summary>
+            <div class="lesson-body">
+              <p>Partículas carregadas podem ionizar diretamente moléculas ou criar espécies reativas a partir da água. LET descreve quanta energia se transfere localmente ao material por comprimento de trajetória segundo a definição usada. Na proteção, reações teciduais têm um limiar aproximado e acima dele a gravidade tende a aumentar. Para efeitos estocásticos, modela-se principalmente a probabilidade de ocorrência, como câncer. Esta distinção é contexto do livro.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Esboce dois gráficos: gravidade com um limiar para reação tecidual e probabilidade em função da dose para efeito estocástico. Marque que os eixos verticais são diferentes.</p>
+              <p class="lesson-prompt" lang="en">Distinguish a tissue reaction from a stochastic effect. How can ionizing radiation cause biological damage?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Ionization may damage molecules directly or create reactive species that damage them. Tissue reactions generally become apparent above an approximate threshold and severity increases with dose. For stochastic effects such as cancer, dose mainly affects the modeled chance of occurrence.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c9-biologia" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c9-protecao" data-lesson data-chapter="9">
+            <summary>Irradiação, contaminação e proteção</summary>
+            <div class="lesson-body">
+              <p>Irradiação é receber radiação de uma fonte. Contaminação é ter material radioativo em uma superfície, na roupa ou incorporado ao corpo. Para uma fonte externa, tempo, distância e blindagem ajudam a reduzir exposição conforme a situação e o tipo de radiação. Para incorporação, importa também quanto tempo o radionuclídeo permanece no corpo. Esta é uma aplicação conceitual do livro.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Compare ficar perto de uma fonte selada com tocar um pó radioativo que fica na mão. Diga quando retirar a fonte encerra a irradiação externa e quando resta material.</p>
+              <p class="lesson-prompt" lang="en">Distinguish irradiation from contamination. What do time, distance and shielding control?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Irradiation means exposure to radiation. Contamination means radioactive material is present where it is not intended. Spending less time near an external source, increasing distance and using suitable shielding can reduce external exposure.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c9-protecao" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lesson-chapter" id="cap-10">
+        <summary><span class="chapter">Capítulo 10</span> Princípios de reatores</summary>
+        <div class="chapter-body">
+          <p>Siga uma geração de nêutrons. Depois compare multiplicação, fuga e a velocidade com que o reator responde.</p>
+          <p class="source-note">Shultis &amp; Faw 3ª ed., a partir da p. 344 do PDF. Lec10, partes 1–3 dos slides e gravações 1–5. Livro, cap. 10. A fórmula dos quatro fatores aparece no anúncio.</p>
+          <p class="chapter-count">10 temas com pergunta em inglês</p>
+          <details class="lesson-card" id="c10-fatores" data-lesson data-chapter="10">
+            <summary>Ciclo de nêutrons e os quatro fatores</summary>
+            <div class="lesson-body">
+              <p>O ciclo começa com nêutrons rápidos de fissão. Algumas fissões rápidas acrescentam nêutrons (ε). Ao desacelerar, parte escapa à captura nas ressonâncias (p). Entre as absorções térmicas, só uma fração acontece no combustível (f). Cada absorção térmica no combustível produz em média η nêutrons de fissão. O produto εpfη dá k∞, sem fuga. η conta por absorção, enquanto ν conta por fissão.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe quatro caixas com setas e feche o ciclo com novos nêutrons rápidos. Escreva η = νΣf/Σa usando as seções do combustível para o grupo térmico.</p>
+              <p><a href="/estudo/#ciclo-neutron">Ver o ciclo dos nêutrons em caixas</a></p>
+              <p class="lesson-prompt" lang="en">Draw the four-factor cycle and distinguish eta from nu. What is included in k-infinity?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Epsilon accounts for fast fission. P is resonance escape probability. F is the fraction of thermal absorption in the fuel. Eta counts fission neutrons per thermal absorption in fuel. Nu is per fission. The product describes multiplication without leakage.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c10-fatores" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c10-fuga" data-lesson data-chapter="10">
+            <summary>Fuga, fator efetivo e criticalidade</summary>
+            <div class="lesson-body">
+              <p>Num sistema finito, nêutrons podem sair antes ou depois de se tornarem térmicos. Multiplique k∞ pelas probabilidades de não fuga Pᶠ e Pᵗ para obter kₑff no modelo dos seis fatores. A razão menor que um indica população em queda entre gerações, igual a um indica reposição e maior que um indica crescimento. Um refletor pode devolver parte dos nêutrons que escapariam e alterar o perfil de fluxo.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Escreva 100 → 98, 100 → 100 e 100 → 102. Em cada caso rotule o estado e indique o efeito de mudar apenas a fuga.</p>
+              <p class="lesson-prompt" lang="en">Why can k-infinity exceed one while a finite reactor is still subcritical? What effect can a reflector have?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Neutrons can leak from a finite core while fast or thermal. Both non-leakage probabilities multiply k-infinity and can make k-effective smaller than one. A reflector can return some neutrons and reduce net leakage.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c10-fuga" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c10-moderacao" data-lesson data-chapter="10">
+            <summary>Espectro térmico e razão moderador/combustível</summary>
+            <div class="lesson-body">
+              <p>Nêutrons térmicos trocam energia com o meio e têm uma distribuição, com escala energética da ordem de kBT. Água leve desacelera bem, mas o hidrogênio também absorve nêutrons. Adicionar moderador pode favorecer p, ao reduzir capturas de ressonância, e ao mesmo tempo reduzir f, porque mais absorções ocorrem fora do combustível. A competição pode gerar um máximo de k∞ para determinada composição.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe p e f respondendo em sentidos opostos ao aumento do moderador, depois esboce seu produto. Diga qual razão você colocou no eixo, moderador/combustível ou seu inverso.</p>
+              <p class="lesson-prompt" lang="en">Explain why adding moderator does not always increase multiplication. What is a thermal neutron spectrum?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Thermal neutrons have an energy distribution set by exchanges with the medium. More moderator may help neutrons escape resonance absorption but can divert thermal absorptions away from fuel. The competition can produce an optimum for a particular system.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c10-moderacao" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c10-difusao" data-lesson data-chapter="10">
+            <summary>Fluxo, corrente, balanço e difusão</summary>
+            <div class="lesson-body">
+              <p>Fluxo escalar mede tráfego de nêutrons de todas as direções. Em uma aproximação difusiva, a corrente líquida é J = −D∇φ, orientada do fluxo mais alto para o mais baixo. Para D constante, em regime estacionário de um grupo com fonte S incluindo produção, o balanço é −D∇²φ + Σaφ = S. O primeiro termo representa a divergência da corrente e o segundo, a absorção.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe uma região com φ alto e outra com φ baixo. Mostre o sentido da corrente. Em um volume, explique produção, absorção e fluxo líquido que cruza a fronteira.</p>
+              <p class="lesson-prompt" lang="en">State Fick's law for neutron diffusion and explain each term in a steady one-group neutron balance.</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Net current is minus the diffusion coefficient times the flux gradient. In steady state, net outward leakage and absorptions are balanced by sources. The diffusion approximation represents a simplified description of spatial transport.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c10-difusao" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c10-buckling" data-lesson data-chapter="10">
+            <summary>Forma do fluxo, buckling e comprimento de difusão</summary>
+            <div class="lesson-body">
+              <p>A flambagem geométrica Bᵍ² mede a curvatura da forma fundamental de fluxo dada pela geometria e pelas fronteiras. A flambagem material Bᵐ² vem das propriedades de produção, absorção e difusão. No modelo homogêneo de um grupo, crítico significa que essas duas quantidades coincidem. O comprimento de difusão L = √(D/Σa) dá a escala de espalhamento antes de absorção nesse modelo. A condição de fluxo nulo é aplicada numa fronteira extrapolada na aproximação de vácuo.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe o perfil de fluxo tipo cosseno em uma placa com máximo no meio e zeros além da fronteira física. Relacione curva mais apertada a maior fuga relativa.</p>
+              <p class="lesson-prompt" lang="en">What do material and geometric buckling represent, and how are they related at criticality in the one-group model?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Geometric buckling is set by the shape and boundaries. Material buckling is set by production, absorption and diffusion properties. They are equal for a critical homogeneous one-group solution.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c10-buckling" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c10-reatividade" data-lesson data-chapter="10">
+            <summary>Reatividade, pcm e dólares</summary>
+            <div class="lesson-body">
+              <p>A reatividade ρ mede o afastamento da criticalidade: ρ = (kₑff − 1)/kₑff. Perto de 1, é aproximadamente kₑff − 1. Um pcm vale 10⁻⁵ de reatividade. Um dólar vale βₑff, a fração efetiva de nêutrons atrasados. Com ρ = 0,001 e βₑff = 0,0065, o sistema tem +100 pcm e cerca de +0,154 dólar.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Faça uma reta de ρ: negativo, zero, positivo, e marque ρ = βₑff como o limiar de criticalidade pronta. Expresse o mesmo ponto em pcm e dólares.</p>
+              <p class="lesson-prompt" lang="en">Define reactivity, pcm and dollars. What does one dollar physically mark?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Reactivity is k-effective minus one, divided by k-effective. One pcm is ten to the minus five in reactivity. Dollars scale reactivity by the effective delayed neutron fraction. One dollar marks the threshold at which prompt neutrons alone can sustain criticality.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c10-reatividade" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c10-feedback" data-lesson data-chapter="10">
+            <summary>Realimentação por temperatura, Doppler e vazio</summary>
+            <div class="lesson-body">
+              <p>Um coeficiente de reatividade diz como ρ muda quando uma variável muda. O aquecimento do combustível alarga ressonâncias de absorção. Em combustível com U-238, esse efeito Doppler costuma aumentar a captura ressonante efetiva e fornecer realimentação negativa. Vapor muda a densidade da água e, com isso, moderação e absorção. O sinal do coeficiente de vazio depende do projeto e do estado, ainda que seja tipicamente negativo em reatores leves nas condições de operação relevantes.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe potência ↑ → temperatura ↑ → captura ressonante ↑ → ρ ↓. Para vazio, diga que menos água muda dois mecanismos e compare os sinais com o contexto do reator.</p>
+              <p class="lesson-prompt" lang="en">How does fuel-temperature Doppler feedback affect reactivity? Why can the void coefficient depend on reactor design?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Fuel heating broadens absorption resonances and usually increases effective resonance capture in uranium-238, giving negative feedback. Voids change both moderation and absorption. The net reactivity effect depends on reactor design and operating state.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c10-feedback" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c10-venenos" data-lesson data-chapter="10">
+            <summary>Venenos de nêutrons, xenônio e samário</summary>
+            <div class="lesson-body">
+              <p>Xenônio-135 e samário-149 absorvem nêutrons e reduzem a reatividade. Parte do xenônio vem do decaimento do iodo-135. Em potência, o xenônio também desaparece por captura de nêutrons. Depois de uma queda de potência, o iodo continua alimentando xenônio por algum tempo e a captura cai, então a concentração pode subir antes de descer. O samário-149 é estável e tem dinâmica diferente.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Esboce I-135 → Xe-135 e duas perdas do Xe: decaimento e captura. Trace qualitativamente um pico de xenônio após desligamento.</p>
+              <p class="lesson-prompt" lang="en">Why can xenon-135 concentration rise after a reactor power reduction? How is samarium-149 different?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Iodine-135 continues feeding xenon after the flux drops. Neutron burnup of xenon is reduced, so xenon can build up temporarily. Samarium-149 is stable; its removal depends on neutron absorption rather than radioactive decay.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c10-venenos" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c10-cinetica" data-lesson data-chapter="10">
+            <summary>Cinética pontual, nêutrons prontos e período</summary>
+            <div class="lesson-body">
+              <p>Os nêutrons prontos saem rapidamente da fissão. Os atrasados surgem após alguns precursores decaírem. A cinética pontual acompanha a população n(t) supondo aproximadamente fixa a forma espacial do fluxo. Num grupo de atrasados e sem fonte externa, dn/dt = [(ρ − β)/Λ]n + λC e dC/dt = (β/Λ)n − λC. Λ é o tempo de geração do modelo e λ é a constante de decaimento do precursor. O período é o tempo característico para o fator e de crescimento ou queda no modo exponencial.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe dois caminhos, fissão → pronto e fissão → precursor → atrasado. Explique qual termo repõe n após o decaimento e por que o modelo só de prontos prevê uma resposta muito mais rápida.</p>
+              <p class="lesson-prompt" lang="en">Why do delayed neutrons matter? What are the neutron population and precursor terms in point kinetics?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Prompt neutrons come directly from fission. Delayed neutrons come from decaying precursors. Point kinetics couples neutron amplitude to precursor buildup and decay. In the delayed-critical regime, the time scale of changes is strongly influenced by the precursor lifetimes.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c10-cinetica" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c10-transiente" data-lesson data-chapter="10">
+            <summary>Salto pronto, modo assintótico e equação inhour</summary>
+            <div class="lesson-body">
+              <p>Depois de um pequeno degrau de reatividade abaixo da criticalidade pronta, n muda rapidamente enquanto os precursores variam pouco. Essa fase é chamada de salto pronto. Depois as populações de precursores se ajustam. A solução pode ser descrita por modos exponenciais, e o modo dominante define o período assintótico. A equação inhour relaciona as taxas desses modos à reatividade e às constantes dos grupos de atrasados.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Trace n(t) antes e depois de um pequeno degrau positivo, com um ajuste inicial rápido seguido de crescimento mais lento. Mostre onde se mede o período T a partir de uma reta em escala logarítmica.</p>
+              <p class="lesson-prompt" lang="en">What is a prompt jump? What does the asymptotic reactor period measure, and what does the inhour equation relate?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">The prompt jump is a rapid initial neutron adjustment while precursor concentrations change little. The asymptotic period characterizes the dominant late exponential mode. The inhour equation relates that mode's rate to reactivity and delayed-neutron group parameters.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c10-transiente" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lesson-chapter" id="cap-11">
+        <summary><span class="chapter">Capítulo 11</span> Reatores de potência</summary>
+        <div class="chapter-body">
+          <p>Siga o calor do combustível à turbina e aprenda a explicar por que cada tipo de reator usa componentes diferentes.</p>
+          <p class="source-note">Shultis &amp; Faw 3ª ed., a partir da p. 393 do PDF. Lec11, partes 1–3 dos slides e gravações 1–4. Ciclo do combustível: início da Lec09. Dica do vaso: Lec11, gravação 3, 1:26:30.</p>
+          <p class="chapter-count">12 temas com pergunta em inglês</p>
+          <details class="lesson-card" id="c11-classificacao" data-lesson data-chapter="11">
+            <summary>Classificação, moderador, refrigerante e materiais</summary>
+            <div class="lesson-body">
+              <p>Pode-se classificar um reator pelo espectro de nêutrons, combustível, moderador e refrigerante. Moderador tira energia dos nêutrons por colisões. Refrigerante tira calor. A mesma água pode fazer os dois em um PWR. Um bom moderador combina desaceleração por colisões com baixa absorção. O refrigerante também precisa transportar calor, ser compatível com materiais e se comportar bem nas condições do projeto.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Faça duas colunas, caminho do nêutron e caminho do calor. Coloque a água em ambas no PWR. Compare, qualitativamente, água leve, água pesada e grafite.</p>
+              <p class="lesson-prompt" lang="en">What is the difference between a moderator and a coolant? What makes a material useful for each role?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">A moderator slows neutrons while ideally absorbing few. A coolant carries heat away and must have suitable thermal and material properties. In some reactor types, one material serves both roles.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c11-classificacao" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c11-pwr" data-lesson data-chapter="11">
+            <summary>PWR: três caminhos de água e geração de eletricidade</summary>
+            <div class="lesson-body">
+              <p>No primário, água pressurizada leva calor do vaso ao gerador de vapor e volta pela bomba. No secundário, o calor atravessa tubos e produz vapor que move a turbina. Após a turbina, o condensador volta a transformar vapor em água. Um circuito de resfriamento rejeita calor para o ambiente. As águas primária e secundária permanecem separadas. O pressurizador regula a pressão do primário, e o gerador de vapor transfere calor.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe núcleo → gerador de vapor → bomba → núcleo e um ciclo separado gerador de vapor → turbina → condensador → bomba. Rotule o pressurizador no primário.</p>
+              <p class="lesson-prompt" lang="en">Draw a PWR and trace the primary and secondary loops. What do the pressurizer, steam generator and condenser do?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">The primary loop transports heat without bulk boiling. The pressurizer controls primary pressure. A steam generator transfers heat to secondary water, producing steam. The steam drives the turbine and is condensed for reuse.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c11-pwr" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c11-pressurizador" data-lesson data-chapter="11">
+            <summary>Pressurizador, nível de líquido e resposta a transientes</summary>
+            <div class="lesson-body">
+              <p>O pressurizador ligado ao primário de um PWR tem água e vapor. Se a água do primário aquece e se expande, pode entrar no pressurizador e comprimir o vapor, elevando a pressão. Spray de água mais fria condensa vapor e reduz pressão. Se a pressão cai, aquecedores produzem vapor para elevá-la. Essa é uma explicação de função, sem confundir o pressurizador com o gerador de vapor.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe um recipiente com água embaixo, almofada de vapor em cima, spray no topo e aquecedores no fundo. Embaixo escreva dois casos, pressão alta → condensar vapor e pressão baixa → gerar vapor.</p>
+              <p class="lesson-prompt" lang="en">What is the role of the steam space in a PWR pressurizer? How do the spray and heaters affect pressure?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">The steam space accommodates changes in primary coolant volume and helps control pressure. A cool spray condenses steam and lowers pressure. Heaters boil water to generate steam and raise pressure.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c11-pressurizador" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c11-vaso" data-lesson data-chapter="11">
+            <summary>Vaso, plenums, combustível e barras de controle</summary>
+            <div class="lesson-body">
+              <p>O vaso contém combustível e internos. A água fria entra pela lateral, desce pelo downcomer, se distribui no plenum inferior, sobe pelo núcleo, se reúne no plenum superior e sai pela perna quente. Em um PWR típico, barras de controle descem de cima para absorver nêutrons. Uma pastilha de combustível fica dentro da vareta revestida. Varetas são reunidas nos elementos combustíveis.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Copie o corte do vaso na lição das dicas. Rotule cold leg, downcomer, lower plenum, fuel assemblies, upper plenum, hot leg e control rods. Trace a água por último para conferir o caminho.</p>
+              <p><a href="/estudo/#vaso">Ver o corte do vaso e copiar o desenho</a></p>
+              <p class="lesson-prompt" lang="en">Draw a typical PWR pressure vessel. Locate the plenums, fuel and control rods, and trace the coolant path.</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Coolant enters through the cold leg, descends in the downcomer and reaches the lower plenum. It rises through fuel assemblies, collects in the upper plenum and leaves in the hot leg. Control rods typically enter from above.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c11-vaso" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c11-bwr" data-lesson data-chapter="11">
+            <summary>BWR: vapor dentro do vaso e percurso até a turbina</summary>
+            <div class="lesson-body">
+              <p>Num BWR, a água ferve ao passar pelo núcleo dentro do vaso. Separadores removem boa parte das gotas e secadores reduzem a umidade do vapor antes de ele seguir à turbina. A água condensada retorna ao vaso. Em um BWR típico, barras entram de baixo na região do núcleo, deixando a parte superior para separação e secagem do vapor.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe um vaso com núcleo, separador, secador e linha de vapor para a turbina. Marque as barras por baixo. Ao lado, coloque o gerador de vapor separado do PWR.</p>
+              <p class="lesson-prompt" lang="en">Draw a BWR steam path. Where does boiling occur, and how does the arrangement compare with a PWR?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Water boils in the BWR vessel. Steam separators and dryers remove water before steam goes directly to the turbine. In a PWR the primary coolant remains liquid and makes secondary steam in a separate steam generator.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c11-bwr" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c11-barreiras" data-lesson data-chapter="11">
+            <summary>Barreiras de contenção e remoção de calor</summary>
+            <div class="lesson-body">
+              <p>O combustível, seu revestimento, a fronteira do circuito primário e a contenção formam barreiras sucessivas à liberação de material radioativo. Depois de desligar a reação em cadeia ainda existe calor de decaimento, então a remoção de calor continua necessária. Condensador e torre de resfriamento cumprem funções distintas: condensar o vapor e rejeitar calor ao ambiente.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe círculos concêntricos de pastilha, revestimento, fronteira do refrigerante e contenção. Ao lado desenhe a curva de calor residual após desligar.</p>
+              <p class="lesson-prompt" lang="en">Name the main barriers to radioactive release. Why must a reactor continue removing heat after shutdown?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">The fuel matrix, cladding, coolant pressure boundary and containment are successive barriers. Fission products continue to decay after shutdown and release heat, so cooling is still needed.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c11-barreiras" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c11-candu" data-lesson data-chapter="11">
+            <summary>CANDU, água pesada, canais e VVER</summary>
+            <div class="lesson-body">
+              <p>A água pesada absorve poucos nêutrons e ajuda a economia de nêutrons no CANDU, o que permite usar urânio natural em configurações típicas. O combustível fica em canais de pressão com refrigerante. O moderador fica separado na calandria, a pressão menor. Canais individuais também permitem reabastecimento em operação em projetos CANDU. VVER é da família dos PWR e usa geradores de vapor horizontais em projetos típicos citados na aula.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe uma calandria com três canais paralelos. Marque refrigerante no tubo e moderador ao redor. Contraste com um único vaso de pressão do PWR.</p>
+              <p class="lesson-prompt" lang="en">Why can a CANDU use natural uranium, and why does it use pressure tubes instead of one large pressure vessel for the coolant?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Heavy water moderates while absorbing relatively few neutrons, improving neutron economy. Pressurized coolant flows in separate fuel channels, while the moderator is in a separate lower-pressure calandria.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c11-candu" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c11-familias" data-lesson data-chapter="11">
+            <summary>Grafite, Magnox, AGR, RBMK e HTGR</summary>
+            <div class="lesson-body">
+              <p>Grafite pode moderar sem servir de refrigerante. Magnox e AGR usam grafite como moderador e CO₂ como refrigerante, com combustíveis e condições de operação diferentes. RBMK usa grafite e água em canais. Separar moderador de refrigerante pode mudar a resposta a vazios, que depende do projeto. Um HTGR usa grafite e gás, normalmente hélio, e pode empregar combustível TRISO, com múltiplas camadas de revestimento em torno de um núcleo de combustível.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Faça uma matriz de tipo, moderador e refrigerante. Desenhe uma partícula TRISO como círculos em torno do combustível. Deixe claro que os revestimentos ajudam a reter produtos de fissão.</p>
+              <p class="lesson-prompt" lang="en">Compare graphite-moderated gas-cooled reactors, RBMK and HTGR. What role does TRISO fuel play?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">In Magnox and AGR, graphite moderates and carbon dioxide cools. An RBMK uses graphite moderation and water-cooled channels. An HTGR commonly uses helium cooling and may use TRISO particles, whose coatings help retain fission products.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c11-familias" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c11-capacidade" data-lesson data-chapter="11">
+            <summary>Gerações e como ler dados de usinas</summary>
+            <div class="lesson-body">
+              <p>Geração do projeto descreve uma família histórica, de primeiros protótipos a conceitos avançados. Não confunda isso com geração de eletricidade. Capacidade elétrica é potência nominal, em GW(e). Produção elétrica é energia gerada no período, em TWh. Fator de capacidade compara energia real com a possível em potência nominal ao longo do período. Uma fatia nacional em porcentagem compara com toda a eletricidade produzida no país. A aula comparou essas medidas em datas específicas.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Para 1 GW por 24 horas a plena potência, a energia é 24 GWh. Se produziu 18 GWh no dia, o fator de capacidade foi 75%. Explique por que isso não é participação da nuclear no país.</p>
+              <p class="lesson-prompt" lang="en">Distinguish capacity, generation, capacity factor and nuclear share of electricity. Why might two country rankings differ?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Capacity measures potential output power. Generation measures energy produced over a period. Capacity factor compares actual output with rated output over time. Nuclear share uses all the country's electricity as the denominator.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c11-capacidade" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c11-geracoes" data-lesson data-chapter="11">
+            <summary>Gerações de projeto e famílias de Geração IV</summary>
+            <div class="lesson-body">
+              <p>Geração I agrupa protótipos históricos e Geração II instalações comerciais maduras. Gerações III e III+ incluem evoluções modernas. A aula apresentou seis famílias da Geração IV: rápidos refrigerados a gás, sódio ou chumbo, além dos conceitos de sal fundido, água supercrítica e temperatura muito alta. Compare pelo refrigerante, espectro de nêutrons e objetivo de projeto. O rótulo de geração não demonstra que uma tecnologia já esteja em operação comercial.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Faça três colunas, família, refrigerante e espectro ou objetivo. Preencha primeiro as famílias que distinguem gás, sódio e chumbo. Explique o que essas escolhas mudam antes de listar nomes.</p>
+              <p class="lesson-prompt" lang="en">What does a reactor generation describe? Give examples of Generation IV concepts and explain one meaningful way to compare them.</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">A generation describes a family of reactor designs and goals. Examples include sodium-cooled fast, molten-salt and very-high-temperature concepts. Compare their coolant, neutron spectrum and intended operating applications.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c11-geracoes" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c11-ciclo" data-lesson data-chapter="11">
+            <summary>Ciclo do combustível: antes e depois do reator</summary>
+            <div class="lesson-body">
+              <p>Antes do uso, o ciclo passa por obtenção e preparação do urânio, conversão, eventual enriquecimento para aumentar a fração de U-235 e fabricação do combustível. A necessidade de enriquecimento depende do tipo de reator. Depois da irradiação, o combustível usado precisa de resfriamento e gestão. Num ciclo aberto, ele segue para armazenamento e disposição. Num ciclo com reciclagem, recuperam-se materiais aproveitáveis e ainda é preciso isolar resíduos.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Desenhe uma linha de caixas da extração ao reator e bifurque após o uso em armazenamento/disposição ou recuperação e reciclagem.</p>
+              <p class="lesson-prompt" lang="en">What is the difference between the front end and back end of the fuel cycle? How do open and recycling approaches differ?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">The front end prepares and fabricates fuel for use. The back end manages irradiated fuel and waste. An open cycle manages spent fuel for disposal, whereas recycling recovers usable materials while still requiring waste management.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c11-ciclo" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+          <details class="lesson-card" id="c11-potencia" data-lesson data-chapter="11">
+            <summary>Potência térmica, elétrica e fonte fria</summary>
+            <div class="lesson-body">
+              <p>Potência térmica mede calor produzido por segundo. A turbina e o gerador convertem parte em potência elétrica: Pₑ = ηPₜ. O restante é rejeitado ao ambiente. Um condensador mais frio pode baixar a pressão de exaustão da turbina e aumentar o trabalho útil no ciclo. A eficiência de Carnot, 1 − Tfria/Tquente em kelvin, é um limite ideal, enquanto a usina real opera com perdas.</p>
+              <p class="on-board"><strong>No quadro ou no papel.</strong> Para 1000 MW térmicos e η = 0,33, obtenha 330 MW elétricos e cerca de 670 MW de calor rejeitado num balanço simples. Desenhe fonte quente → máquina → fonte fria.</p>
+              <p class="lesson-prompt" lang="en">How are thermal power and electrical power related? Why can a colder condenser help efficiency?</p>
+              <details class="model"><summary>Conferir resposta em inglês</summary><p lang="en">Electrical power is thermal power multiplied by conversion efficiency. The remaining energy is largely rejected as heat. A colder condenser can lower turbine back pressure and increase available work, within real component and cycle limits.</p></details>
+              <button type="button" class="light-button lesson-button" data-train="c11-potencia" hidden>Treinar esta pergunta em 3 min</button>
+            </div>
+          </details>
+        </div>
+      </details>
+    </section>
+    <footer class="sources">
+      <h3>Fontes e escopo</h3>
+      <p>Slides e gravações do EGMN 610 arquivados no material da disciplina, e Shultis &amp; Faw, <cite>Fundamentals of Nuclear Science and Engineering</cite>, 3ª ed. As referências de página são do PDF, incluindo a capa. No Cap. 9, a gravação arquivada sustenta a lição de dose. Os cartões extras do livro estão identificados no texto.</p>
+      <p>As perguntas foram escritas para treino. O anúncio e as falas sobre possíveis perguntas estão em <a href="/estudo/#dicas">Dicas do professor</a>.</p>
+    </footer>
+  </main>
+  <template id="timer-controls">
+    <span class="timer-label">Tempo de resposta</span>
+    <span class="clock" role="timer" aria-label="Tempo restante">3:00</span>
+    <div class="actions">
+      <button class="primary" data-toggle type="button">Começar</button>
+      <button class="secondary" data-reset type="button">Zerar</button>
+    </div>
+    <span class="timer-status" role="status"></span>
+  </template>
+  <script src="/estudo/cronometro.js"></script>
+  <script src="/estudo/aulas/treino.js"></script>
+</body>
+</html>

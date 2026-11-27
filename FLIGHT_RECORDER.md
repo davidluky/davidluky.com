@@ -2,6 +2,16 @@
 
 Chronological log of the portfolio quality pass. Newest session appended at top of each section.
 
+## 2026-11-27 — EGMN 610 chapter lessons
+
+Added [Aulas do zero](https://davidluky.com/estudo/aulas/) with 69 original
+teaching and practice cards across 11 chapters. Mapped the available lecture
+decks and archived recordings to the textbook. Chapter 8 is supplementary and
+excluded from mixed practice. Chapter 9 uses the archived recording for dose
+concepts and labels book context. Both pages share the same timer and styles.
+Focused checks cover links, chapter selection, hidden answers, and timer
+completion. The archive establishes teaching coverage and suggested topics.
+
 ## 2026-11-27 — Transcript-backed oral practice for EGMN 610
 
 Used the archived exam announcement and lecture captions to add a beginner

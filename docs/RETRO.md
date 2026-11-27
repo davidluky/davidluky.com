@@ -1,5 +1,12 @@
 # Retro
 
+## 2026-11-27 — Temporary study content
+
+Keep a temporary guide in one static directory with one navigation entry so
+removal stays focused. Static HTML still needs the site's skip link and
+structured data. Preserve the owner's removal decision and use the normal
+production path for both publication and removal.
+
 ## 2026-10-02 — Reconcile facts and preserve divergent work
 
 A stale, dirty primary checkout is not a safe release base. Build from fresh remote main in an isolated registered worktree, preserve the original changes and leave an explicit handoff. Describe visitor-visible capabilities with current evidence; checklist percentage, simulation outcomes and unpublished security work need their actual limits in both languages.

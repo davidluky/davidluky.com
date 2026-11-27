@@ -2,6 +2,15 @@
 
 Chronological log of the portfolio quality pass. Newest session appended at top of each section.
 
+## 2026-11-27 — EGMN 610 study tab
+
+Added the Study / Estudo link to desktop and mobile navigation and placed the
+study guide at [/estudo/](https://davidluky.com/estudo/). The guide covers the
+X-ray tube, the November 27–30 plan, Chapters 1–11, and a timed four-question
+oral mock. Its diagram, timer controls, hidden model answer, and a full mock
+round were exercised in the browser before integration. The guide stays online
+until the owner requests removal.
+
 ## 2026-11-05 — BioLegis and Ciências Elementares in the catalog; four cards refreshed
 
 David asked to list every site and project still missing and refresh the rest.

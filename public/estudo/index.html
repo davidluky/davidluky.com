@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Revisão do EGMN 610 com esquemas para o quadro e treino oral em inglês.">
+  <meta name="theme-color" content="#12342e">
+  <title>EGMN 610 | Prova oral</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LearningResource",
+      "name": "EGMN 610 | Prova oral",
+      "url": "https://davidluky.com/estudo/",
+      "inLanguage": ["pt-BR", "en"],
+      "learningResourceType": "Study guide"
+    }
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #142f29;
+      --body: #29413b;
+      --muted: #4d645d;
+      --green: #135343;
+      --panel: #fff;
+      --paper: #eef4f1;
+      --line: #cbdad3;
+      --amber: #f4ca7a;
+      --radius: 16px;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      font-size: 100%;
+      scroll-behavior: smooth;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--body); line-height: 1.58; }
+    a { color: var(--green); text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: 2px; }
+    button, summary { cursor: pointer; }
+    button { font: inherit; }
+    :focus-visible { outline: 3px solid #c57716; outline-offset: 4px; }
+    .skip { position: absolute; top: -4rem; z-index: 4; background: white; padding: .65rem 1rem; }
+    .skip:focus { top: .5rem; left: .5rem; }
+    .wrap { width: min(100% - 3rem, 1140px); margin-inline: auto; }
+    header { background: #12342e; color: #fff; border-bottom: 4px solid var(--amber); }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: .8rem 1.6rem; padding-block: 1rem; }
+    .course { font-weight: 750; letter-spacing: .11em; text-decoration: none; color: #fff; white-space: nowrap; }
+    nav { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; }
+    nav a { color: #e7f3ed; text-decoration: none; font-size: .93rem; }
+    nav a:hover { text-decoration: underline; }
+    main { padding-bottom: 3rem; }
+    .hero { display: grid; grid-template-columns: 1fr auto; gap: 1.2rem 2rem; align-items: end; padding: 2.7rem 0 2rem; border-bottom: 1px solid var(--line); }
+    .eyebrow, .date, .chapter, .timer-label { font-weight: 750; letter-spacing: .08em; text-transform: uppercase; font-size: .86rem; }
+    .eyebrow { color: var(--green); margin: 0 0 .45rem; }
+    h1, h2, h3, h4 { color: var(--ink); line-height: 1.14; margin: 0; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; }
+    h1 { font-size: clamp(2.45rem, 7vw, 4.8rem); letter-spacing: -.055em; }
+    h2 { font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -.04em; }
+    h3 { font-size: 1.2rem; }
+    h4 { font-size: 1rem; }
+    p { margin: .6rem 0 0; }
+    .date { align-self: center; color: var(--green); padding: .75rem 0 .75rem 1rem; border-left: 2px solid #a2bcb0; }
+    .date span { display: block; color: var(--muted); font-weight: 600; letter-spacing: 0; text-transform: none; }
+    .section { padding-top: 2.4rem; scroll-margin-top: 1rem; }
+    .lead { max-width: 72ch; margin: .7rem 0 1.25rem; }
+    .lesson-grid { display: grid; grid-template-columns: 1fr 1.12fr; gap: 1.25rem; align-items: start; }
+    .steps { display: grid; gap: .8rem; margin: 0; padding: 0; list-style: none; counter-reset: steps; }
+    .steps li { position: relative; background: white; border: 1px solid var(--line); border-radius: var(--radius); padding: .85rem 1rem .85rem 3.35rem; }
+    .steps li::before { counter-increment: steps; content: counter(steps); position: absolute; top: .8rem; left: .9rem; width: 1.8rem; height: 1.8rem; display: grid; place-items: center; background: #e2efe8; border-radius: 50%; color: var(--green); font-weight: 750; }
+    .steps strong { display: block; color: var(--ink); }
+    figure { margin: 0; background: #153b34; color: #edf8f2; border-radius: var(--radius); overflow: hidden; }
+    .figure-title { padding: .85rem 1.05rem 0; font-size: 1rem; font-weight: 750; }
+    canvas { display: block; width: 100%; height: auto; }
+    figcaption { padding: 0 1.05rem 1rem; color: #deeee6; font-size: .94rem; }
+    .draw { background: #e0eee6; border-radius: var(--radius); padding: 1rem 1.1rem; margin-top: .9rem; }
+    .draw ol { margin: .45rem 0 0; padding-left: 1.3rem; }
+    .formula { border-left: 3px solid #78702f; background: #f9f3df; padding: .65rem .85rem; margin-top: .85rem; border-radius: 0 8px 8px 0; }
+    .equation { white-space: nowrap; font-family: Georgia, serif; font-weight: 700; }
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin-top: 1rem; }
+    .panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.1rem; }
+    .practice { display: grid; grid-template-columns: minmax(0, 1fr) 13rem; gap: 1.1rem; background: #12342e; color: #eef9f3; border-radius: var(--radius); padding: 1.25rem; margin-top: 1.2rem; }
+    .practice h3, .practice h4 { color: white; }
+    .question { font-size: clamp(1.08rem, 2vw, 1.35rem); line-height: 1.45; margin-top: .6rem; }
+    .practice details { border-top: 1px solid #4c6a62; margin-top: .9rem; padding: .65rem 0 0; }
+    .practice summary { color: #f4dca6; }
+    .timer { display: grid; justify-items: center; align-content: start; gap: .35rem; background: #22483f; border-radius: 12px; padding: .8rem .6rem; }
+    .clock { font-variant-numeric: tabular-nums; font-weight: 750; font-size: 2.45rem; line-height: 1.1; }
+    .actions { display: flex; gap: .35rem; flex-wrap: wrap; justify-content: center; }
+    .timer-status { font-size: .86rem; min-height: 1.25rem; text-align: center; }
+    button { border: 1px solid transparent; border-radius: 8px; padding: .44rem .7rem; font-weight: 700; }
+    .primary { background: var(--amber); color: #28200f; }
+    .primary:hover { background: #ffda91; }
+    .secondary { background: transparent; color: #fff; border-color: #88a69b; }
+    .secondary:hover { background: #31594d; }
+    .light-button { color: white; background: var(--green); }
+    .light-button:hover { background: #1e6d59; }
+    .schedule { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; margin-top: 1rem; }
+    .schedule h3 { margin-bottom: .35rem; }
+    .duration { color: var(--green); font-weight: 750; margin: 0; }
+    .topics { display: grid; gap: .55rem; margin-top: 1rem; }
+    .topics > details { background: white; border: 1px solid var(--line); border-radius: 10px; }
+    .topics summary { padding: .78rem 1rem; color: var(--ink); font-weight: 700; }
+    .chapter { color: var(--green); margin-right: .45rem; }
+    .topic-body { padding: 0 1rem 1rem; }
+    .topic-body .question { font-size: 1.03rem; }
+    .topic-body details { border-top: 1px solid var(--line); margin-top: .7rem; padding-top: .35rem; }
+    .topic-body details summary { padding: .3rem 0; color: var(--green); font-size: .93rem; }
+    .sim-controls { margin-top: .85rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+    .sim-position { color: #cfe4d9; font-size: .9rem; }
+    .sources { border-top: 1px solid var(--line); margin-top: 2.2rem; padding-top: 1rem; font-size: .94rem; }
+    .sources ul { margin: .4rem 0 0; padding-left: 1.2rem; }
+    [hidden] { display: none !important; }
+    @media (max-width: 900px) {
+      .lesson-grid { grid-template-columns: 1fr; }
+      .schedule { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 570px) {
+      .wrap { width: calc(100% - 1.5rem); }
+      .top, .hero { display: grid; grid-template-columns: 1fr; }
+      .hero { padding-top: 1.7rem; }
+      .date { padding: .2rem 0 .2rem .65rem; }
+      .practice, .split, .schedule { grid-template-columns: 1fr; }
+      .timer { justify-items: start; padding: .75rem .8rem; }
+      .timer-status { text-align: left; }
+    }
+    @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
+    @media print {
+      header, .timer, button, .sim-controls, .skip { display: none; }
+      .wrap { width: 100%; }
+      .section { break-inside: avoid; }
+      .practice, figure { print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main-content">Pular para o conteúdo principal</a>
+  <header>
+    <div class="wrap top">
+      <a class="course" href="/">David Luky</a>
+      <nav aria-label="Seções do guia">
+        <a href="#raios-x">Raios X</a>
+        <a href="#plano">Plano até segunda</a>
+        <a href="#revisao">Revisão por capítulo</a>
+        <a href="#simulado">Simulado</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="wrap" tabindex="-1">
+    <div class="hero">
+      <div>
+        <p class="eyebrow">EGMN 610 · Engenharia nuclear</p>
+        <h1>Prova oral</h1>
+        <p>Estude em português. Desenhe no quadro e responda em inglês em até três minutos.</p>
+      </div>
+      <div class="date">Segunda, 30 de novembro<span>17h–19h ET · janela do grupo</span></div>
+    </div>
+
+    <section class="section" id="raios-x" aria-labelledby="tube-title">
+      <h2 id="tube-title">Tubo de raios X, do zero</h2>
+      <p class="lead">Um tubo de raios X é uma ampola a vácuo. Dentro dela, elétrons saem de um filamento quente, são acelerados por uma tensão e atingem um alvo metálico. No alvo, parte da energia vira fótons de raios X e a maior parte vira calor.</p>
+      <div class="lesson-grid">
+        <div>
+          <ol class="steps">
+            <li><strong>O cátodo libera elétrons.</strong> Uma corrente aquece o filamento. Alguns elétrons ganham energia suficiente para sair da superfície do metal. Isso se chama emissão termiônica.</li>
+            <li><strong>A tensão acelera os elétrons.</strong> O cátodo é negativo em relação ao ânodo. A diferença de potencial acelera os elétrons em direção ao alvo positivo, pelo vácuo.</li>
+            <li><strong>O alvo produz raios X.</strong> Perto de um núcleo, um elétron incidente pode mudar de velocidade e emitir um fóton. Ele também pode arrancar um elétron de uma camada interna de um átomo do alvo.</li>
+            <li><strong>Os fótons saem pela janela.</strong> Desenhe o feixe saindo do ponto de impacto no alvo e atravessando a janela do tubo.</li>
+          </ol>
+          <p class="formula"><span class="equation">E<sub>γ,máx</sub> = eΔV</span>. Se um elétron entregar toda a sua energia cinética a um único fóton, esse fóton chega ao limite. A <strong>60 kV</strong>, o limite é <strong>60 keV</strong>.</p>
+        </div>
+        <div>
+          <figure>
+            <div class="figure-title">O desenho para copiar no quadro</div>
+            <canvas id="tube-diagram" width="1120" height="620" role="img" aria-label="Ampola a vácuo com cátodo à esquerda e alvo do ânodo à direita. Elétrons viajam do filamento ao alvo. Os raios X saem do alvo pela janela inferior.">Desenhe o cátodo negativo à esquerda e o alvo do ânodo positivo à direita. Trace a seta dos elétrons do cátodo ao alvo e a seta dos raios X do alvo pela janela.</canvas>
+            <figcaption>Rótulos para falar em inglês: <span lang="en">heated filament, cathode, vacuum, electron beam, anode target, X-ray beam, window</span>.</figcaption>
+          </figure>
+          <div class="draw">
+            <h3>Como desenhar em 30 segundos</h3>
+            <ol>
+              <li>Contorne a ampola e escreva <strong>vacuum</strong>.</li>
+              <li>Faça um zigue-zague à esquerda para o <strong>cathode (−)</strong> e um traço inclinado à direita para o <strong>anode target (+)</strong>.</li>
+              <li>Trace a seta <strong>electrons</strong> até o alvo. A partir do ponto de impacto, trace outra seta pela <strong>window</strong> e rotule <strong>X-rays</strong>.</li>
+              <li>Escreva <strong>ΔV</strong> entre os eletrodos e ponha a equação ao lado.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+      <div class="split">
+        <article class="panel">
+          <h3>Por que existe um contínuo?</h3>
+          <p>O campo elétrico do núcleo desvia e desacelera o elétron incidente. Em cada interação, ele pode ceder uma fração diferente da sua energia a um fóton. Essas diversas energias formam o contínuo de <em>bremsstrahlung</em>.</p>
+        </article>
+        <article class="panel">
+          <h3>Por que existem linhas?</h3>
+          <p>Se o elétron incidente abrir uma vaga numa camada interna, um elétron de uma camada mais externa pode preenchê-la. O fóton emitido leva a diferença fixa entre os dois níveis, o que produz uma linha característica do metal.</p>
+        </article>
+      </div>
+      <div class="draw">
+        <h3>Se pedirem o espectro</h3>
+        <p>Coloque <strong>energia do fóton</strong> no eixo horizontal e <strong>intensidade</strong> no vertical. Esboce uma curva contínua que termina em <strong>eΔV</strong>. Acrescente picos estreitos sobre a curva e rotule <strong>characteristic lines</strong>.</p>
+      </div>
+      <div class="practice" id="treino-raios-x" aria-labelledby="first-practice">
+        <div>
+          <h3 id="first-practice">Sua primeira pergunta</h3>
+          <p class="question" lang="en">Draw and label an X-ray tube. Explain how the tube produces a continuous spectrum and characteristic lines. What sets the maximum photon energy?</p>
+          <details>
+            <summary>Conferir depois de responder</summary>
+            <p lang="en">The heated filament in the cathode releases electrons by thermionic emission. A potential difference accelerates them through the vacuum toward the positive anode target. At the target, interactions with the electric field of nuclei can convert different fractions of the electron energy into photons. This produces the bremsstrahlung continuum. An incident electron can also eject an inner-shell electron from a target atom. When an outer-shell electron fills that vacancy, the energy difference can be emitted as a characteristic X-ray. The maximum photon energy is e times the applied voltage, so a 60-kilovolt tube has a 60-keV endpoint.</p>
+          </details>
+        </div>
+        <div class="timer" data-timer>
+          <span class="timer-label">Tempo de resposta</span>
+          <span class="clock" role="timer" aria-label="Tempo restante">3:00</span>
+          <div class="actions">
+            <button class="primary" data-toggle type="button">Começar</button>
+            <button class="secondary" data-reset type="button">Zerar</button>
+          </div>
+          <span class="timer-status" role="status"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="plano" aria-labelledby="plan-title">
+      <h2 id="plan-title">Plano até segunda</h2>
+      <p class="lead">O capítulo 1 entra como revisão de memória. Hoje, priorize os exemplos do anúncio. Para cada tema, leia o resumo, feche a resposta e explique de novo em voz alta.</p>
+      <div class="schedule">
+        <article class="panel"><h3>Sexta, 27/11</h3><p class="duration">2 blocos de 50 min</p><p>No primeiro, use 5 min para isótopos e eV, 20 para raios X, 20 para <a href="#cap10">k<sub>∞</sub></a> e 5 para corrigir. No segundo, faça energia de ligação, meia-vida e valor de Q.</p></article>
+        <article class="panel"><h3>Sábado, 28/11</h3><p class="duration">3 blocos de 45 min</p><p>Fótons e detectores. Depois, dose. Por fim, criticalidade, cinética e os circuitos de PWR e BWR. Encerre cada bloco com uma resposta sem consulta.</p></article>
+        <article class="panel"><h3>Domingo, 29/11</h3><p class="duration">2 blocos de 40 min</p><p>Em cada bloco, faça <a href="#simulado">um sorteio de quatro perguntas</a> com câmera e quadro. Corrija e repita as duas respostas em que mais travou.</p></article>
+        <article class="panel"><h3>Segunda, 30/11</h3><p class="duration">20 min</p><p>Refaça o tubo e o ciclo do nêutron de memória. Confira câmera, áudio e quadro antes das 17h ET.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="revisao" aria-labelledby="review-title">
+      <h2 id="review-title">Revisão por capítulo</h2>
+      <p class="lead">Numere o desenho só se isso ajudar a contar a sequência. Dê a ideia principal nos primeiros 20 segundos, explique o mecanismo, escreva a equação com seus termos e feche com uma consequência.</p>
+      <div class="topics">
+        <details id="cap1" data-topic>
+          <summary><span class="chapter">Cap. 1</span> Isótopos e unidades</summary>
+          <div class="topic-body"><p>O número de prótons Z identifica o elemento. Isótopos têm o mesmo Z e números de nêutrons diferentes. Escreva carbono-12 e carbono-14, e calcule N = A − Z. Um eV é a energia que uma carga elementar ganha ao atravessar uma diferença de potencial de 1 V.</p><p class="question" lang="en">What makes carbon-12 and carbon-14 isotopes? Define the electron volt.</p><details><summary>Conferir resposta em inglês</summary><p lang="en">They have the same proton number, six, but different neutron numbers, six and eight. An electron volt is the energy gained by an electron accelerated through one volt.</p></details></div>
+        </details>
+        <details id="cap2" data-topic>
+          <summary><span class="chapter">Caps. 2–3</span> Fótons, níveis atômicos e raios X</summary>
+          <div class="topic-body"><p>Um fóton de frequência ν tem energia E = hν. Esboce dois níveis e uma seta descendente do mais alto para o mais baixo. A energia do fóton emitido é a diferença entre os níveis. Aplique isso às linhas características na <a href="#raios-x">lição do tubo</a>.</p><p class="question" lang="en">How do discrete atomic energy levels produce characteristic X-rays?</p><details><summary>Conferir resposta em inglês</summary><p lang="en">An inner-shell vacancy allows an electron from a higher-energy level to move into the vacancy. If the transition emits a photon, its energy equals the difference between those levels. Different target elements have different characteristic line energies.</p></details></div>
+        </details>
+        <details id="cap4" data-topic>
+          <summary><span class="chapter">Cap. 4</span> Defeito de massa e energia de ligação</summary>
+          <div class="topic-body"><p>A energia de ligação B é a energia necessária para separar o núcleo em prótons e nêutrons. Para massas nucleares, B = [Zm<sub>p</sub> + Nm<sub>n</sub> − m<sub>núcleo</sub>]c². Esboce B/A por número de massa A. A curva cresce para núcleos leves, tem um máximo amplo na região ferro–níquel e cai gradualmente para núcleos mais pesados.</p><p class="question" lang="en">What is nuclear binding energy? Use binding energy per nucleon to explain why fusion of light nuclei and fission of heavy nuclei can both release energy.</p><details><summary>Conferir resposta em inglês</summary><p lang="en">Binding energy is the energy required to separate a nucleus into its nucleons. Suitable fusion or fission reactions move toward products with higher binding energy per nucleon. For those reactions, the total rest mass of the products is smaller and the difference appears as released energy.</p></details></div>
+        </details>
+        <details id="cap5" data-topic>
+          <summary><span class="chapter">Cap. 5</span> Decaimento e meia-vida</summary>
+          <div class="topic-body"><p>Para uma população de um radionuclídeo sem reposição, N(t) = N₀e<sup>−λt</sup>. A atividade é λN, medida em Bq, e t<sub>½</sub> = ln(2)/λ. Desenhe a exponencial e marque N₀, N₀/2 e N₀/4 nos tempos 0, t<sub>½</sub> e 2t<sub>½</sub>.</p><p class="question" lang="en">Sketch radioactive decay and explain what remains after two half-lives. How are activity and the number of nuclei related?</p><details><summary>Conferir resposta em inglês</summary><p lang="en">Each half-life halves the remaining population. After two half-lives, one fourth remains. Activity equals the decay constant times the number of undecayed nuclei and is measured in decays per second.</p></details></div>
+        </details>
+        <details id="cap6" data-topic>
+          <summary><span class="chapter">Cap. 6</span> Reações nucleares e valor de Q</summary>
+          <div class="topic-body"><p>Q = (massa inicial total − massa final total)c². Q positivo libera energia. Q negativo exige aporte de energia. Numa reação induzida com alvo parado, conserve também o momento: o recuo dos produtos pode fazer a energia de limiar superar |Q|.</p><p class="question" lang="en">What does the sign of the Q-value tell you? Why can the laboratory threshold exceed the magnitude of a negative Q-value?</p><details><summary>Conferir resposta em inglês</summary><p lang="en">A positive Q releases rest-mass energy and a negative Q requires energy. With a stationary target and an incident particle, the initial system has momentum. The final products must carry that momentum, so some incident energy remains in their motion at threshold.</p></details></div>
+        </details>
+        <details id="cap7" data-topic>
+          <summary><span class="chapter">Cap. 7</span> Interações de fótons e atenuação</summary>
+          <div class="topic-body"><p>Conte três histórias. No fotoelétrico, o fóton é absorvido e ejeta um elétron. No Compton, o fóton se espalha com energia menor e o elétron recua. Na produção de pares perto de um núcleo, o fóton pode criar um elétron e um pósitron acima do limiar nominal de 1,022 MeV. Em feixe estreito e monoenergético, I = I₀e<sup>−μx</sup>.</p><p class="question" lang="en">Compare the photoelectric effect, Compton scattering, and pair production. What happens to the incident photon in each case?</p><details><summary>Conferir resposta em inglês</summary><p lang="en">In the photoelectric effect, a bound electron absorbs the incident photon and is ejected. In Compton scattering, the outgoing photon has lower energy and a different direction. In pair production near a nucleus, the photon disappears and an electron–positron pair is created.</p></details></div>
+        </details>
+        <details id="cap8" data-topic>
+          <summary><span class="chapter">Cap. 8</span> Detectores e espectros</summary>
+          <div class="topic-body"><p>O detector transforma uma interação em um sinal. Num detector a gás, colete a carga produzida pela ionização. Num cintilador, converta a energia depositada em luz e depois em sinal elétrico. Num semicondutor, colete pares elétron–lacuna produzidos pela interação. Contar pulsos mede quantos eventos foram detectados. Medir a altura dos pulsos pode estimar a energia depositada.</p><p class="question" lang="en">How does a scintillation detector turn radiation into an electrical pulse? How does pulse counting differ from spectroscopy?</p><details><summary>Conferir resposta em inglês</summary><p lang="en">Energy deposited in the scintillator produces light. A photodetector converts light into an electrical pulse. Counting records detected events. A calibrated pulse-height spectrum provides information about deposited energies.</p></details></div>
+        </details>
+        <details id="cap9" data-topic>
+          <summary><span class="chapter">Cap. 9</span> Dose absorvida, equivalente e efetiva</summary>
+          <div class="topic-body"><p>Dose absorvida é energia depositada por massa, em Gy (J/kg). A dose equivalente em um tecido pondera a dose absorvida pelo tipo de radiação, usando w<sub>R</sub>. A dose efetiva pondera adicionalmente os tecidos, usando w<sub>T</sub>. As duas doses ponderadas usam Sv.</p><p class="question" lang="en">What does one gray measure? How do equivalent and effective dose add biological weighting?</p><details><summary>Conferir resposta em inglês</summary><p lang="en">One gray is one joule deposited per kilogram. Equivalent dose weights absorbed dose in a tissue by radiation type. Effective dose then weights the equivalent doses of different tissues. Both weighted quantities use the sievert.</p></details></div>
+        </details>
+        <details id="cap10" data-topic>
+          <summary><span class="chapter">Cap. 10</span> Ciclo do nêutron, criticalidade e cinética</summary>
+          <div class="topic-body">
+            <p>Abra a <strong>Figura 10.1, p. 348 do PDF</strong> (p. 325 impressa). No quadro, ligue as etapas <strong>nêutrons rápidos → moderação → nêutrons térmicos → absorção no combustível → próxima geração</strong>.</p>
+            <p><span class="equation">k<sub>∞</sub> = εpfη</span>. Leia os fatores na ordem do ciclo.</p>
+            <ul><li><strong>ε, fast fission factor</strong> — inclui o ganho adicional das fissões rápidas.</li><li><strong>p, resonance escape probability</strong> — fração que chega à faixa térmica sem absorção nas ressonâncias durante a moderação.</li><li><strong>f, thermal utilization factor</strong> — fração das absorções térmicas que ocorre no combustível.</li><li><strong>η, reproduction factor</strong> — nêutrons de fissão produzidos por absorção térmica no combustível.</li></ul>
+            <p>Para um reator finito, k<sub>eff</sub> inclui perdas por fuga. Se k<sub>eff</sub> &lt; 1, a população diminui de uma geração para a próxima. Em k<sub>eff</sub> = 1, permanece constante. Acima de 1, cresce. Os nêutrons atrasados influenciam a escala de tempo da resposta do reator.</p>
+            <p class="question" lang="en">Draw one neutron generation in a thermal reactor. Define all four factors in k-infinity and explain what changes when you account for leakage.</p>
+            <details><summary>Conferir resposta em inglês</summary><p lang="en">Start with fast neutrons from fission. Some additional neutrons are produced by fast fissions, represented by epsilon. During slowing down, p is the probability of escaping resonance absorption. Of thermal absorptions, f is the fraction in fuel. Eta is the number of fission neutrons produced per thermal absorption in fuel. Their product is the multiplication factor without leakage. In a finite reactor, k-effective accounts for neutron leakage.</p></details>
+          </div>
+        </details>
+        <details id="cap11" data-topic>
+          <summary><span class="chapter">Cap. 11</span> PWR, BWR e geração elétrica</summary>
+          <div class="topic-body"><p><strong>PWR:</strong> desenhe o reator e o gerador de vapor ligados por um circuito de água primária pressurizada. Desenhe um segundo circuito com vapor indo à turbina e voltando como água pelo condensador. <strong>BWR:</strong> desenhe o vapor saindo do vaso do reator para a turbina e depois retornando como água. Marque onde a água ferve em cada esquema.</p><p class="question" lang="en">Draw a PWR and a BWR. Where is steam produced in each system, and what reaches the turbine?</p><details><summary>Conferir resposta em inglês</summary><p lang="en">In a PWR, pressurized primary water remains liquid and transfers heat in a steam generator. Steam from the secondary circuit reaches the turbine. In a BWR, water boils in the reactor vessel and steam from that vessel reaches the turbine.</p></details></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="simulado" aria-labelledby="mock-title">
+      <h2 id="mock-title">Simulado em inglês</h2>
+      <p class="lead">Sorteie quatro temas diferentes. Para cada pergunta, diga a resposta com o quadro à vista e confira o modelo depois que o tempo acabar.</p>
+      <button class="light-button" id="shuffle" type="button">Sortear quatro perguntas</button>
+      <div class="practice" id="mock-card" hidden>
+        <div>
+          <p class="sim-position" id="mock-position" role="status"></p>
+          <h3 class="question" id="mock-question" lang="en" tabindex="-1"></h3>
+          <details id="mock-reveal">
+            <summary>Conferir depois de responder</summary>
+            <p id="mock-answer" lang="en"></p>
+          </details>
+          <div class="sim-controls">
+            <button type="button" class="secondary" id="mock-back">Anterior</button>
+            <button type="button" class="secondary" id="mock-next">Próxima</button>
+          </div>
+          <p id="mock-done" role="status" hidden>Rodada concluída. Repita as duas respostas em que teve mais dificuldade.</p>
+        </div>
+        <div class="timer" data-timer>
+          <span class="timer-label">Tempo de resposta</span>
+          <span class="clock" role="timer" aria-label="Tempo restante">3:00</span>
+          <div class="actions">
+            <button class="primary" data-toggle type="button">Começar</button>
+            <button class="secondary" data-reset type="button">Zerar</button>
+          </div>
+          <span class="timer-status" role="status"></span>
+        </div>
+      </div>
+      <noscript><p>Ative o JavaScript para usar os cronômetros e o sorteio. As lições e respostas continuam disponíveis acima.</p></noscript>
+    </section>
+    <footer class="sources">
+      <h3>Referências</h3>
+      <ul>
+        <li>Shultis &amp; Faw, <cite>Fundamentals of Nuclear Science and Engineering</cite>, 3ª ed., capítulos 1–11.</li>
+        <li><a href="https://www-pub.iaea.org/mtcd/publications/pdf/pub1564webnew-74666420.pdf">IAEA · Diagnostic Radiology Physics, cap. 5</a></li>
+        <li><a href="https://www.nrc.gov/education-regulatory-research/the-student-corner/unit-3-nuclear-reactorsenergy-generation">U.S. NRC · Unit 3, Nuclear Reactors and Energy Generation</a></li>
+      </ul>
+    </footer>
+  </main>
+  <script>
+    function drawTube() {
+      const canvas = document.getElementById('tube-diagram');
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      ctx.scale(2, 2);
+
+      const textColor = '#edf8f2';
+      const muted = '#c0d9cc';
+      const wire = '#86d7bd';
+      const photon = '#f4ca7a';
+      function line(points, color, width = 2) {
+        ctx.beginPath();
+        ctx.strokeStyle = color;
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.lineWidth = width;
+        points.forEach(([x, y], index) => index ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
+        ctx.stroke();
+      }
+      function arrow(x1, y1, x2, y2, color) {
+        line([[x1, y1], [x2, y2]], color, 3);
+        const angle = Math.atan2(y2 - y1, x2 - x1);
+        const head = 10;
+        line([[x2 - head * Math.cos(angle - .55), y2 - head * Math.sin(angle - .55)],
+          [x2, y2],
+          [x2 - head * Math.cos(angle + .55), y2 - head * Math.sin(angle + .55)]], color, 3);
+      }
+      function label(text, x, y, color = textColor, size = 19) {
+        ctx.fillStyle = color;
+        ctx.font = '600 ' + size + 'px system-ui, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText(text, x, y);
+      }
+
+      ctx.strokeStyle = '#38594f';
+      ctx.lineWidth = .5;
+      for (let x = 20; x < 560; x += 20) {
+        ctx.beginPath();
+        ctx.moveTo(x, 13);
+        ctx.lineTo(x, 285);
+        ctx.stroke();
+      }
+      for (let y = 17; y < 285; y += 20) {
+        ctx.beginPath();
+        ctx.moveTo(20, y);
+        ctx.lineTo(540, y);
+        ctx.stroke();
+      }
+
+      ctx.beginPath();
+      ctx.roundRect(48, 69, 464, 155, 38);
+      ctx.fillStyle = '#1b483e';
+      ctx.fill();
+      ctx.strokeStyle = muted;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      label('Cathode (−)', 115, 50);
+      label('Anode (+)', 449, 50);
+      label('Vacuum', 280, 94, muted, 17);
+
+      line([[38, 130], [106, 130], [106, 140]], muted);
+      line([[38, 160], [106, 160], [106, 153]], muted);
+      line([[106, 140], [113, 153], [120, 140], [127, 153], [134, 140], [142, 153]], wire, 3);
+      line([[116, 166], [116, 180]], muted, 1);
+      label('Heated filament', 129, 202, muted, 17);
+
+      line([[518, 146], [437, 146]], muted);
+      line([[414, 120], [450, 173]], textColor, 8);
+      arrow(154, 146, 426, 146, wire);
+      label('Electrons', 286, 133, wire, 18);
+      label('Target', 467, 116, muted, 17);
+
+      line([[359, 224], [403, 224]], '#1b483e', 5);
+      line([[359, 224], [403, 224]], photon, 2);
+      arrow(429, 146, 350, 281, photon);
+      label('Window', 447, 240, photon, 17);
+      label('X-rays', 414, 282, photon, 19);
+    }
+
+    function createTimer(element) {
+      const clock = element.querySelector('.clock');
+      const toggle = element.querySelector('[data-toggle]');
+      const resetButton = element.querySelector('[data-reset]');
+      const status = element.querySelector('.timer-status');
+      const fullTime = 180000;
+      let remaining = fullTime;
+      let deadline = 0;
+      let interval;
+
+      function render() {
+        const seconds = Math.ceil(remaining / 1000);
+        clock.textContent = Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0');
+      }
+      function stop() {
+        clearInterval(interval);
+        deadline = 0;
+      }
+      function tick() {
+        if (!deadline) return;
+        remaining = Math.max(0, deadline - Date.now());
+        render();
+        if (remaining === 0) {
+          stop();
+          toggle.textContent = 'Repetir';
+          status.textContent = 'Tempo encerrado.';
+        }
+      }
+      function reset() {
+        stop();
+        remaining = fullTime;
+        toggle.textContent = 'Começar';
+        status.textContent = '';
+        render();
+      }
+      toggle.addEventListener('click', () => {
+        if (deadline) {
+          tick();
+          if (!deadline) return;
+          stop();
+          toggle.textContent = 'Continuar';
+          status.textContent = 'Em pausa.';
+          return;
+        }
+        if (!remaining) remaining = fullTime;
+        deadline = Date.now() + remaining;
+        toggle.textContent = 'Pausar';
+        status.textContent = 'Cronômetro em andamento.';
+        tick();
+        interval = setInterval(tick, 180);
+      });
+      resetButton.addEventListener('click', reset);
+      document.addEventListener('visibilitychange', tick);
+      return {reset};
+    }
+
+    const timers = Array.from(document.querySelectorAll('[data-timer]'), createTimer);
+    const shuffle = document.getElementById('shuffle');
+    const mockCard = document.getElementById('mock-card');
+    const mockQuestion = document.getElementById('mock-question');
+    const mockPosition = document.getElementById('mock-position');
+    const mockAnswer = document.getElementById('mock-answer');
+    const mockReveal = document.getElementById('mock-reveal');
+    const mockDone = document.getElementById('mock-done');
+    const back = document.getElementById('mock-back');
+    const next = document.getElementById('mock-next');
+    const questions = Array.from(document.querySelectorAll('[data-topic], #raios-x .practice'), topic => ({
+      group: topic.id === 'cap2' || !topic.id ? 'raios-x' : topic.id,
+      prompt: topic.querySelector('.question').textContent.trim(),
+      answer: topic.querySelector('details p[lang="en"]').textContent.trim()
+    }));
+    let round = [];
+    let index = 0;
+
+    function showQuestion() {
+      const question = round[index];
+      timers[1].reset();
+      mockCard.hidden = false;
+      mockReveal.open = false;
+      mockDone.hidden = true;
+      mockQuestion.textContent = question.prompt;
+      mockAnswer.textContent = question.answer;
+      mockPosition.textContent = 'Pergunta ' + (index + 1) + ' de ' + round.length;
+      back.hidden = index === 0;
+      next.hidden = false;
+      next.textContent = index === round.length - 1 ? 'Concluir rodada' : 'Próxima pergunta';
+      mockQuestion.focus();
+    }
+
+    shuffle.addEventListener('click', () => {
+      const pool = [...questions];
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+      const seen = new Set();
+      round = pool.filter(question => {
+        if (seen.has(question.group)) return false;
+        seen.add(question.group);
+        return true;
+      }).slice(0, 4);
+      index = 0;
+      shuffle.textContent = 'Sortear nova rodada';
+      showQuestion();
+    });
+    back.addEventListener('click', () => {
+      if (index === 0) return;
+      index--;
+      showQuestion();
+    });
+    next.addEventListener('click', () => {
+      if (index < round.length - 1) {
+        index++;
+        showQuestion();
+        return;
+      }
+      timers[1].reset();
+      mockDone.hidden = false;
+      next.hidden = true;
+      mockDone.tabIndex = -1;
+      mockDone.focus();
+    });
+    function openLinkedChapter() {
+      const linked = document.getElementById(location.hash.slice(1));
+      if (linked?.matches('[data-topic]')) linked.open = true;
+    }
+    window.addEventListener('hashchange', openLinkedChapter);
+    openLinkedChapter();
+    drawTube();
+  </script>
+</body>
+</html>

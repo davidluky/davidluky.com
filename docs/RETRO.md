@@ -1,5 +1,11 @@
 # Retro
 
+## 2026-11-27 — Course hints and coverage
+
+Read the caption context around an exam reference before promoting a topic
+to the practice round. Mark lecture emphasis, suggestions and announcement
+examples with their sources. Keep untaught material as optional reading.
+
 ## 2026-11-27 — Temporary study content
 
 Keep a temporary guide in one static directory with one navigation entry so

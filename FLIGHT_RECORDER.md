@@ -2,6 +2,16 @@
 
 Chronological log of the portfolio quality pass. Newest session appended at top of each section.
 
+## 2026-11-27 — Transcript-backed oral practice for EGMN 610
+
+Used the archived exam announcement and lecture captions to add a beginner
+Chapter 2 entry point and four practice lessons. Lec09 at 48:16–49:30 suggests
+photon interactions. Lec11 part 3 at 1:26:30–1:27:00 suggests the pressure-vessel
+sketch. The announcement gives the X-ray tube and four-factor formula as
+examples. Lec10 part 1 at 0:15 places Chapter 8 outside the taught material,
+so detectors are extra and outside the mixed round. The guide cites clips
+without reproducing caption text. The current Canvas module required sign-in.
+
 ## 2026-11-27 — EGMN 610 study tab
 
 Added the Study / Estudo link to desktop and mobile navigation and placed the

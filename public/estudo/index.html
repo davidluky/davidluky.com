@@ -64,6 +64,28 @@
     .date span { display: block; color: var(--muted); font-weight: 600; letter-spacing: 0; text-transform: none; }
     .section { padding-top: 2.4rem; scroll-margin-top: 1rem; }
     .lead { max-width: 72ch; margin: .7rem 0 1.25rem; }
+    .start { background: #dcece3; border-radius: var(--radius); padding: 1rem 1.15rem; margin-top: 1.3rem; }
+    .start a { font-weight: 750; }
+    .hint-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; }
+    .hint-grid a { display: block; font-size: 1.1rem; font-weight: 750; }
+    .source-note { color: var(--muted); font-size: .91rem; }
+    .concept-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin: 1rem 0; }
+    .concept-grid p { margin-top: .48rem; }
+    .comparison { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin-top: 1rem; }
+    .board { background: #153b34; color: #edf8f2; border-radius: var(--radius); padding: .95rem 1.05rem; margin-top: .9rem; }
+    .board h3 { color: #fff; }
+    .board p, .board ol { margin: .55rem 0 0; }
+    .board ol { padding-left: 1.2rem; }
+    .board strong { color: #f4dca6; }
+    .flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .55rem; margin-top: .7rem; }
+    .flow p { margin: 0; padding: .55rem .65rem; background: #22483f; border-radius: 8px; }
+    .flow strong { display: block; }
+    .checks { margin-top: 1rem; }
+    .checks details { border-top: 1px solid var(--line); padding: .55rem 0; }
+    .checks summary { color: var(--green); font-weight: 700; }
+    .round-picker { display: flex; flex-wrap: wrap; gap: .55rem; }
+    .outline-button { border-color: var(--green); color: var(--green); background: white; }
+    .outline-button:hover { background: #dbece2; }
     .lesson-grid { display: grid; grid-template-columns: 1fr 1.12fr; gap: 1.25rem; align-items: start; }
     .steps { display: grid; gap: .8rem; margin: 0; padding: 0; list-style: none; counter-reset: steps; }
     .steps li { position: relative; background: white; border: 1px solid var(--line); border-radius: var(--radius); padding: .85rem 1rem .85rem 3.35rem; }
@@ -114,13 +136,14 @@
     @media (max-width: 900px) {
       .lesson-grid { grid-template-columns: 1fr; }
       .schedule { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 570px) {
       .wrap { width: calc(100% - 1.5rem); }
       .top, .hero { display: grid; grid-template-columns: 1fr; }
       .hero { padding-top: 1.7rem; }
       .date { padding: .2rem 0 .2rem .65rem; }
-      .practice, .split, .schedule { grid-template-columns: 1fr; }
+      .practice, .split, .schedule, .hint-grid, .concept-grid, .comparison, .flow { grid-template-columns: 1fr; }
       .timer { justify-items: start; padding: .75rem .8rem; }
       .timer-status { text-align: left; }
     }
@@ -139,9 +162,10 @@
     <div class="wrap top">
       <a class="course" href="/">David Luky</a>
       <nav aria-label="Seções do guia">
-        <a href="#raios-x">Raios X</a>
-        <a href="#plano">Plano até segunda</a>
-        <a href="#revisao">Revisão por capítulo</a>
+        <a href="#capitulo-2">Começar pelo capítulo 2</a>
+        <a href="#dicas">Dicas do professor</a>
+        <a href="#plano">Plano</a>
+        <a href="#revisao">Revisão</a>
         <a href="#simulado">Simulado</a>
       </nav>
     </div>
@@ -155,6 +179,66 @@
       </div>
       <div class="date">Segunda, 30 de novembro<span>17h–19h ET · janela do grupo</span></div>
     </div>
+    <div class="start">
+      <strong>Acabou de ler o capítulo 1?</strong> Comece com <a href="#capitulo-2">30 minutos de física moderna</a>. A ideia de fóton que você vai aprender ali ajuda a explicar tanto o tubo de raios X como as interações que o professor citou.
+    </div>
+
+    <section class="section" id="dicas" aria-labelledby="hints-title">
+      <h2 id="hints-title">Dicas do professor</h2>
+      <p class="lead">Estes são os exemplos citados no anúncio e as perguntas que ele sugeriu nas gravações arquivadas. Use-os como prioridade de estudo. O anúncio indica 2–3 perguntas de 2–3 minutos, com câmera ligada e quadro disponível. O simulado usa quatro perguntas para praticar os quatro temas.</p>
+      <div class="hint-grid">
+        <article class="panel"><a href="#raios-x">Desenhar o tubo de raios X</a><p>Mostre de onde saem os elétrons, onde os fótons nascem e por que o espectro tem uma curva e picos.</p><p class="source-note">Exemplo do anúncio. Lec03, 0:01–0:10, explicação no quadro.</p></article>
+        <article class="panel"><a href="#ciclo-neutron">Explicar os quatro fatores de <i>k</i><sub>∞</sub></a><p>Conte o caminho de uma geração de nêutrons à próxima e explique cada símbolo.</p><p class="source-note">Exemplo do anúncio. Lec10, parte 1, 0:32–1:09.</p></article>
+        <article class="panel"><a href="#fotons">Transformar fótons em partículas carregadas</a><p>Compare fotoelétrico, Compton e produção de pares. Diga o que sai de cada interação.</p><p class="source-note">Possível pergunta na Lec09, 48:16–49:30.</p></article>
+        <article class="panel"><a href="#vaso">Desenhar o vaso de um reator</a><p>Localize combustível, plenums e barras de controle. Mostre o percurso da água no PWR e compare com o BWR.</p><p class="source-note">Possível pergunta da oral ou final na Lec11, parte 3, 1:26:30–1:27:00.</p></article>
+      </div>
+      <p class="source-note">Na Lec07, parte 3, 0:04–0:04:30, o professor destacou o que foi explicado nas gravações. Na Lec10, parte 1, 0:15, ele informou que o Cap. 8, sobre detectores, ficaria fora das aulas. A revisão de detectores abaixo fica como leitura extra.</p>
+    </section>
+
+    <section class="section" id="capitulo-2" aria-labelledby="ch2-title">
+      <h2 id="ch2-title">Capítulo 2, do zero</h2>
+      <p class="lead">Abra o Cap. 2 na p. 42 do PDF do Shultis &amp; Faw (p. 19 impressa). Faça 10 minutos de leitura guiada, 10 minutos desenhando e 10 minutos respondendo em voz alta. Você já tem a unidade de energia de que precisa, o elétron-volt.</p>
+      <div class="concept-grid">
+        <article class="panel">
+          <h3>Comece pelo fóton</h3>
+          <p>Luz chega em pacotes de energia chamados <strong>fótons</strong>. Raios X e raios gama são fótons. A frequência <i>ν</i> diz quantas oscilações acontecem por segundo. Quanto maior a frequência, maior a energia de cada fóton.</p>
+          <p class="formula"><span class="equation">E<sub>γ</sub> = hν = hc/λ</span>. <i>h</i> é a constante de Planck, <i>c</i> é a velocidade da luz e <i>λ</i> é o comprimento de onda. Comprimento de onda menor significa energia maior.</p>
+          <p><strong>No quadro.</strong> Desenhe duas ondas em espaços iguais. A que tem mais ciclos tem menor <i>λ</i> e maior <i>E<sub>γ</sub></i>.</p>
+        </article>
+        <article class="panel">
+          <h3>Fotoelétrico, um pacote inteiro</h3>
+          <p>Imagine um elétron preso na superfície de um metal. Para escapar, ele precisa de pelo menos a energia <i>Φ</i>, a <strong>função trabalho</strong>. Um fóton entrega sua energia. A sobra pode virar movimento.</p>
+          <p class="formula"><span class="equation">T<sub>máx</sub> = hν − Φ</span>. Se o fóton tem 5 eV e <i>Φ</i> = 2 eV, o elétron mais rápido sai com 3 eV. Com fótons de 1 eV nesse exemplo, aumentar apenas a intensidade não atinge o limiar de emissão de um fóton por elétron.</p>
+          <p><strong>No quadro.</strong> Desenhe uma seta de luz até a superfície e outra de elétron saindo. Marque o fóton como absorvido.</p>
+        </article>
+        <article class="panel">
+          <h3>Compton, o fóton sai defletido</h3>
+          <p>Imagine um fóton encontrando um elétron inicialmente parado. O elétron recua. O fóton segue em outra direção, com menos energia e maior comprimento de onda se for espalhado por um ângulo diferente de zero.</p>
+          <p class="formula"><span class="equation">Δλ = (h/m<sub>e</sub>c)(1 − cos θ)</span>. <i>θ</i> é o ângulo entre o fóton incidente e o fóton espalhado. O deslocamento é zero a 0° e máximo a 180°.</p>
+          <p><strong>No quadro.</strong> Desenhe o fóton entrando da esquerda, o fóton saindo na diagonal e o elétron recuando em outra direção. Marque <i>θ</i> entre as duas direções do fóton.</p>
+        </article>
+        <article class="panel">
+          <h3>Relatividade e matéria como onda</h3>
+          <p>A massa de repouso <i>m</i> corresponde à energia <span class="equation">E<sub>0</sub> = mc²</span>. Uma partícula em movimento tem também energia cinética <span class="equation">T = (γ − 1)mc²</span>, onde <span class="equation">γ = 1/√(1 − v²/c²)</span>. Se <i>v</i> é muito menor que <i>c</i>, vale a aproximação <span class="equation">T ≈ ½mv²</span>.</p>
+          <p>Até o elétron tem comprimento de onda associado, <span class="equation">λ = h/p</span>, em que <i>p</i> é o momento. Quanto maior o momento, menor esse comprimento. A incerteza <span class="equation">Δx Δp ≥ ℏ/2</span> liga a precisão possível na posição à precisão no momento.</p>
+          <p><strong>Para aplicar.</strong> Um elétron e um pósitron têm energia de repouso de cerca de 0,511 MeV cada. Isso prepara a ideia de produção de pares.</p>
+        </article>
+      </div>
+      <div class="checks">
+        <h3>Confira sem olhar</h3>
+        <details><summary>Qual tem mais energia por fóton, 0,05 nm ou 0,1 nm?</summary><p>O de 0,05 nm tem o dobro da energia, por <i>E</i> = <i>hc</i>/<i>λ</i>.</p></details>
+        <details><summary>No Compton, o que muda a 180° em relação a 0°?</summary><p>O fóton perde mais energia e o aumento do comprimento de onda é máximo. A 0° a fórmula dá Δλ = 0.</p></details>
+        <details><summary>Por que uma partícula rápida pode exigir relatividade?</summary><p>Quando <i>v</i> é uma fração importante de <i>c</i>, <i>γ</i> se distancia de 1 e a aproximação clássica perde precisão.</p></details>
+      </div>
+      <div class="practice" data-practice="modern" aria-labelledby="ch2-practice">
+        <div><h3 id="ch2-practice">Treino do capítulo 2</h3>
+          <p class="question" lang="en">Draw the photoelectric effect and Compton scattering. What happens to the photon and the electron in each case?</p>
+          <details><summary>Conferir depois de responder</summary><p lang="en">A photon carries energy h times its frequency. In the photoelectric effect it is absorbed, and that energy can eject an electron. At a metal surface, the maximum kinetic energy is the photon energy minus the work function. In Compton scattering, a photon transfers some energy and momentum to a recoil electron. A scattered photon still leaves. At a nonzero scattering angle, it has lower energy and a longer wavelength.</p></details>
+        </div>
+        <div class="timer" data-timer></div>
+      </div>
+      <p class="source-note">Lec02, parte 1, 0:06–0:24 e 0:48–1:17. Parte 2, 0:12–0:44 e 1:03–1:12. A fala sobre a fórmula de Compton em 0:40:30 menciona exames e tarefa em geral.</p>
+    </section>
 
     <section class="section" id="raios-x" aria-labelledby="tube-title">
       <h2 id="tube-title">Tubo de raios X, do zero</h2>
@@ -200,7 +284,7 @@
         <h3>Se pedirem o espectro</h3>
         <p>Coloque <strong>energia do fóton</strong> no eixo horizontal e <strong>intensidade</strong> no vertical. Esboce uma curva contínua que termina em <strong>eΔV</strong>. Acrescente picos estreitos sobre a curva e rotule <strong>characteristic lines</strong>.</p>
       </div>
-      <div class="practice" id="treino-raios-x" aria-labelledby="first-practice">
+      <div class="practice" id="treino-raios-x" data-practice="tube" data-professor aria-labelledby="first-practice">
         <div>
           <h3 id="first-practice">Sua primeira pergunta</h3>
           <p class="question" lang="en">Draw and label an X-ray tube. Explain how the tube produces a continuous spectrum and characteristic lines. What sets the maximum photon energy?</p>
@@ -209,25 +293,97 @@
             <p lang="en">The heated filament in the cathode releases electrons by thermionic emission. A potential difference accelerates them through the vacuum toward the positive anode target. At the target, interactions with the electric field of nuclei can convert different fractions of the electron energy into photons. This produces the bremsstrahlung continuum. An incident electron can also eject an inner-shell electron from a target atom. When an outer-shell electron fills that vacancy, the energy difference can be emitted as a characteristic X-ray. The maximum photon energy is e times the applied voltage, so a 60-kilovolt tube has a 60-keV endpoint.</p>
           </details>
         </div>
-        <div class="timer" data-timer>
-          <span class="timer-label">Tempo de resposta</span>
-          <span class="clock" role="timer" aria-label="Tempo restante">3:00</span>
-          <div class="actions">
-            <button class="primary" data-toggle type="button">Começar</button>
-            <button class="secondary" data-reset type="button">Zerar</button>
-          </div>
-          <span class="timer-status" role="status"></span>
-        </div>
+        <div class="timer" data-timer></div>
       </div>
+    </section>
+
+    <section class="section" id="fotons" aria-labelledby="photons-title">
+      <h2 id="photons-title">Do fóton à partícula carregada</h2>
+      <p class="lead">Raios X e gama não têm carga elétrica. Quando interagem com a matéria, podem produzir elétrons ou pósitrons rápidos. Essas partículas carregadas depositam energia ao ionizar e excitar outros átomos. Por isso o fóton é <strong>indiretamente ionizante</strong>.</p>
+      <div class="comparison">
+        <article class="panel"><h3>Fotoelétrico</h3><p>O átomo absorve o fóton e um elétron ligado é ejetado. A energia cinética do elétron é aproximadamente a energia do fóton menos sua energia de ligação.</p><p><strong>Sai:</strong> elétron. O fóton incidente desaparece.</p></article>
+        <article class="panel"><h3>Compton</h3><p>O fóton transfere parte da energia a um elétron. O elétron recua e um fóton espalhado sai com energia menor quando há desvio.</p><p><strong>Saem:</strong> elétron de recuo e fóton espalhado.</p></article>
+        <article class="panel"><h3>Produção de pares</h3><p>Perto de um núcleo, o fóton pode se converter em um elétron e um pósitron. O núcleo permite conservar o momento. O limiar nominal é 2<i>m</i><sub>e</sub><i>c</i>² = 1,022 MeV, com pequena correção de recuo.</p><p><strong>Saem:</strong> elétron e pósitron. O fóton incidente desaparece.</p></article>
+      </div>
+      <div class="board"><h3>O que vai no quadro</h3><ol>
+        <li><strong>Fotoelétrico.</strong> <span lang="en">Incoming photon</span> → átomo → <span lang="en">photoelectron</span>.</li>
+        <li><strong>Compton.</strong> <span lang="en">Incoming photon</span> → elétron → desenhe duas setas, <span lang="en">scattered photon</span> e <span lang="en">recoil electron</span>.</li>
+        <li><strong>Pares.</strong> <span lang="en">Incoming photon</span> → região perto do núcleo → duas setas, <span lang="en">electron</span> e <span lang="en">positron</span>. Escreva 1,022 MeV ao lado.</li>
+      </ol></div>
+      <div class="practice" data-practice="photons" data-professor aria-labelledby="photon-practice">
+        <div><h3 id="photon-practice">Treino de interações</h3>
+          <p class="question" lang="en">How can an X-ray or gamma-ray photon produce secondary charged particles? Sketch the three interactions and identify what comes out in each case.</p>
+          <details><summary>Conferir depois de responder</summary><p lang="en">In the photoelectric effect, the photon is absorbed and an electron is ejected. In Compton scattering, both a recoil electron and a lower-energy scattered photon emerge at a nonzero angle. In pair production near a nucleus, the incoming photon is converted into an electron and a positron. The nominal threshold is 1.022 MeV, the combined rest energy of the pair. These charged particles can then ionize the medium.</p></details>
+        </div>
+        <div class="timer" data-timer></div>
+      </div>
+      <p class="source-note">Lec09, 48:16–49:30. As interações são desenvolvidas no Cap. 7, §7.3 do Shultis &amp; Faw.</p>
+    </section>
+
+    <section class="section" id="ciclo-neutron" aria-labelledby="cycle-title">
+      <h2 id="cycle-title">Uma geração de nêutrons</h2>
+      <p class="lead">Na <strong>fissão</strong>, um núcleo se divide e pode liberar nêutrons. Alguns causam novas fissões. Pense em <i>k</i> como a razão entre o número de nêutrons da próxima geração e o da geração atual. Se há 100 agora e 102 depois, <i>k</i> = 1,02.</p>
+      <p>Num reator térmico, os nêutrons nascem rápidos. O <strong>moderador</strong> reduz a energia deles por colisões. Alguns são absorvidos no caminho. Outros chegam a baixas energias e podem ser absorvidos no combustível, onde uma parte das absorções provoca fissão.</p>
+      <div class="board"><h3>Conte o ciclo na ordem dos eventos</h3>
+        <div class="flow" aria-label="Os quatro fatores na ordem do ciclo">
+          <p><strong>ε · Fissões rápidas</strong>Multiplicação extra por fissões antes da termalização.</p>
+          <p><strong><i>p</i> · Moderação</strong>Probabilidade de sobreviver à absorção em ressonâncias enquanto desacelera.</p>
+          <p><strong><i>f</i> · Absorções térmicas</strong>Fração das absorções térmicas que ocorre no combustível.</p>
+          <p><strong>η · Próxima geração</strong>Nêutrons de fissão produzidos por absorção térmica no combustível.</p>
+        </div>
+        <p>No quadro, ligue as quatro caixas com setas e volte de <strong>η</strong> ao início com uma seta de <span lang="en">new fast neutrons</span>. Veja também a Fig. 10.1, p. 348 do PDF.</p>
+      </div>
+      <p class="formula"><span class="equation"><i>k</i><sub>∞</sub> = ε<i>pf</i>η</span> despreza a fuga de nêutrons. No sistema finito, <span class="equation"><i>k</i><sub>eff</sub> = <i>k</i><sub>∞</sub><i>P</i><sub>F</sub><i>P</i><sub>T</sub></span>. Os dois <i>P</i> são as probabilidades de não fuga das populações rápida e térmica.</p>
+      <p>Para <i>k</i><sub>eff</sub> = 1, cada geração repõe a anterior e dizemos que o reator está <strong>crítico</strong>. Abaixo de 1 a população cai. Acima de 1 cresce. Se 100 nêutrons geram 98, <i>k</i><sub>eff</sub> = 0,98 e o sistema é subcrítico.</p>
+      <div class="practice" data-practice="reactor" data-professor aria-labelledby="cycle-practice">
+        <div><h3 id="cycle-practice">Treino de <i>k</i><sub>∞</sub></h3>
+          <p class="question" lang="en">Sketch one neutron generation in a thermal reactor. Write the four-factor formula, define each factor, and explain what changes in a finite reactor.</p>
+          <details><summary>Conferir depois de responder</summary><p lang="en">Start with fast fission neutrons. Epsilon accounts for additional fast fissions. During slowing down, p is the probability of escaping resonance absorption. Of the thermal neutrons absorbed, f is the fraction absorbed in fuel. Eta is the number of fission neutrons produced per thermal absorption in fuel. Their product is k-infinity. For a finite reactor, multiply by the fast and thermal non-leakage probabilities to get k-effective.</p></details>
+        </div>
+        <div class="timer" data-timer></div>
+      </div>
+      <p class="source-note">Anúncio da oral. Lec10, parte 1, 0:23–1:09.</p>
+    </section>
+
+    <section class="section" id="vaso" aria-labelledby="vessel-title">
+      <h2 id="vessel-title">O vaso do reator no quadro</h2>
+      <p class="lead">O <strong>vaso de pressão</strong> é o recipiente de aço que abriga o núcleo e mantém o refrigerante sob pressão. O <strong>núcleo</strong> contém os elementos combustíveis. Um <strong>plenum</strong> é um espaço interno onde a água pode se distribuir ou se reunir. É mais fácil lembrar os dois plenums seguindo a água.</p>
+      <div class="lesson-grid">
+        <div>
+          <ol class="steps">
+            <li><strong>Desenhe o contorno do vaso e um retângulo no meio.</strong> Marque o retângulo <span lang="en">core / fuel assemblies</span>. Deixe um espaço embaixo (<span lang="en">lower plenum</span>) e outro em cima (<span lang="en">upper plenum</span>).</li>
+            <li><strong>Coloque a entrada fria na lateral alta.</strong> A água entra pela <span lang="en">cold leg</span> e desce pelo espaço anular junto à parede, o <span lang="en">downcomer</span>.</li>
+            <li><strong>Vire a seta no fundo e suba pelo núcleo.</strong> A água se distribui no plenum inferior, sobe pelo combustível e recolhe calor. Sai no plenum superior e segue pela <span lang="en">hot leg</span>.</li>
+            <li><strong>Acrescente as barras de controle.</strong> No PWR típico, entram por cima. Elas absorvem nêutrons. O combustível fica no núcleo e fornece calor ao refrigerante.</li>
+          </ol>
+        </div>
+        <figure>
+          <div class="figure-title">Corte simplificado do vaso do PWR</div>
+          <canvas id="vessel-diagram" width="1120" height="760" role="img" aria-label="PWR. A água entra pela perna fria, desce pela lateral, passa pelo plenum inferior, sobe pelo núcleo, passa pelo plenum superior e sai pela perna quente. Barras de controle entram por cima.">Desenhe o núcleo no centro, o plenum inferior abaixo e o superior acima. Represente a água descendo pela lateral e subindo pelo núcleo. Marque as barras de controle no topo.</canvas>
+          <figcaption>Copie primeiro as cinco etapas do caminho da água. Depois acrescente as barras de controle e os rótulos.</figcaption>
+        </figure>
+      </div>
+      <div class="split">
+        <article class="panel"><h3>PWR · Onde se forma vapor</h3><p>A água do vaso fica líquida sob pressão. Ela leva calor a um <strong>gerador de vapor</strong>. Em outro circuito, a água ferve e o vapor vai à turbina. As duas águas trocam calor sem se misturar.</p></article>
+        <article class="panel"><h3>BWR · Onde se forma vapor</h3><p>A água ferve <strong>dentro do vaso</strong>. Sobre o núcleo, desenhe separadores e secadores, depois uma saída de vapor para a turbina. Num BWR típico, as barras de controle entram por baixo.</p></article>
+      </div>
+      <div class="practice" data-practice="vessel" data-professor aria-labelledby="vessel-practice">
+        <div><h3 id="vessel-practice">Treino de desenho do vaso</h3>
+          <p class="question" lang="en">Draw a typical PWR pressure vessel. Label the lower and upper plenums, fuel assemblies, and control rods. Trace the coolant path and explain where steam is made in a PWR and in a BWR.</p>
+          <details><summary>Conferir depois de responder</summary><p lang="en">Coolant enters from the cold leg and descends along the vessel wall in the downcomer. It reaches the lower plenum below the core, then flows upward through the fuel assemblies. It collects in the upper plenum and exits through the hot leg. The control rods enter from above in a typical PWR and absorb neutrons. A PWR makes steam in a separate steam generator. In a typical BWR, water boils in the vessel, steam is separated above the core, and control rods enter from below.</p></details>
+        </div>
+        <div class="timer" data-timer></div>
+      </div>
+      <p class="source-note">Lec11, parte 2, 0:47–0:54 e 1:07–1:12. Parte 3, 1:26:30–1:27:00. Os esquemas mostram configurações típicas.</p>
     </section>
 
     <section class="section" id="plano" aria-labelledby="plan-title">
       <h2 id="plan-title">Plano até segunda</h2>
-      <p class="lead">O capítulo 1 entra como revisão de memória. Hoje, priorize os exemplos do anúncio. Para cada tema, leia o resumo, feche a resposta e explique de novo em voz alta.</p>
+      <p class="lead">O capítulo 1 entra como revisão de memória. Em cada bloco, leia, desenhe ou escreva a equação e tente explicar o mecanismo em inglês. Abra a resposta depois da tentativa.</p>
       <div class="schedule">
-        <article class="panel"><h3>Sexta, 27/11</h3><p class="duration">2 blocos de 50 min</p><p>No primeiro, use 5 min para isótopos e eV, 20 para raios X, 20 para <a href="#cap10">k<sub>∞</sub></a> e 5 para corrigir. No segundo, faça energia de ligação, meia-vida e valor de Q.</p></article>
-        <article class="panel"><h3>Sábado, 28/11</h3><p class="duration">3 blocos de 45 min</p><p>Fótons e detectores. Depois, dose. Por fim, criticalidade, cinética e os circuitos de PWR e BWR. Encerre cada bloco com uma resposta sem consulta.</p></article>
-        <article class="panel"><h3>Domingo, 29/11</h3><p class="duration">2 blocos de 40 min</p><p>Em cada bloco, faça <a href="#simulado">um sorteio de quatro perguntas</a> com câmera e quadro. Corrija e repita as duas respostas em que mais travou.</p></article>
+        <article class="panel"><h3>Sexta, 27/11</h3><p class="duration">2 blocos de 50 min</p><p>Primeiro, 30 min de <a href="#capitulo-2">Cap. 2</a> e 20 de <a href="#raios-x">tubo de raios X</a>. Depois, 25 min de <a href="#fotons">interações de fótons</a>, 15 de <a href="#ciclo-neutron">ciclo do nêutron</a> e 10 de treino sem consulta.</p></article>
+        <article class="panel"><h3>Sábado, 28/11</h3><p class="duration">3 blocos de 45 min</p><p>Vaso, PWR e BWR no primeiro. Energia de ligação, meia-vida e Q no segundo. Dose, criticalidade e cinética no terceiro. Revise detectores apenas se sobrar tempo.</p></article>
+        <article class="panel"><h3>Domingo, 29/11</h3><p class="duration">2 blocos de 40 min</p><p>Faça a rodada das quatro dicas e depois o sorteio misto no <a href="#simulado">simulado</a>. Use câmera e quadro. Corrija e repita as duas respostas em que mais travou.</p></article>
         <article class="panel"><h3>Segunda, 30/11</h3><p class="duration">20 min</p><p>Refaça o tubo e o ciclo do nêutron de memória. Confira câmera, áudio e quadro antes das 17h ET.</p></article>
       </div>
     </section>
@@ -261,8 +417,8 @@
           <div class="topic-body"><p>Conte três histórias. No fotoelétrico, o fóton é absorvido e ejeta um elétron. No Compton, o fóton se espalha com energia menor e o elétron recua. Na produção de pares perto de um núcleo, o fóton pode criar um elétron e um pósitron acima do limiar nominal de 1,022 MeV. Em feixe estreito e monoenergético, I = I₀e<sup>−μx</sup>.</p><p class="question" lang="en">Compare the photoelectric effect, Compton scattering, and pair production. What happens to the incident photon in each case?</p><details><summary>Conferir resposta em inglês</summary><p lang="en">In the photoelectric effect, a bound electron absorbs the incident photon and is ejected. In Compton scattering, the outgoing photon has lower energy and a different direction. In pair production near a nucleus, the photon disappears and an electron–positron pair is created.</p></details></div>
         </details>
         <details id="cap8" data-topic>
-          <summary><span class="chapter">Cap. 8</span> Detectores e espectros</summary>
-          <div class="topic-body"><p>O detector transforma uma interação em um sinal. Num detector a gás, colete a carga produzida pela ionização. Num cintilador, converta a energia depositada em luz e depois em sinal elétrico. Num semicondutor, colete pares elétron–lacuna produzidos pela interação. Contar pulsos mede quantos eventos foram detectados. Medir a altura dos pulsos pode estimar a energia depositada.</p><p class="question" lang="en">How does a scintillation detector turn radiation into an electrical pulse? How does pulse counting differ from spectroscopy?</p><details><summary>Conferir resposta em inglês</summary><p lang="en">Energy deposited in the scintillator produces light. A photodetector converts light into an electrical pulse. Counting records detected events. A calibrated pulse-height spectrum provides information about deposited energies.</p></details></div>
+          <summary><span class="chapter">Cap. 8 · extra</span> Detectores e espectros</summary>
+          <div class="topic-body"><p>O professor informou que deixaria o capítulo 8 fora das aulas. Este cartão fica para leitura extra.</p><p>O detector transforma uma interação em um sinal. Num detector a gás, colete a carga produzida pela ionização. Num cintilador, converta a energia depositada em luz e depois em sinal elétrico. Num semicondutor, colete pares elétron–lacuna produzidos pela interação. Contar pulsos mede quantos eventos foram detectados. Medir a altura dos pulsos pode estimar a energia depositada.</p><p class="question" lang="en">How does a scintillation detector turn radiation into an electrical pulse? How does pulse counting differ from spectroscopy?</p><details><summary>Conferir resposta em inglês</summary><p lang="en">Energy deposited in the scintillator produces light. A photodetector converts light into an electrical pulse. Counting records detected events. A calibrated pulse-height spectrum provides information about deposited energies.</p></details></div>
         </details>
         <details id="cap9" data-topic>
           <summary><span class="chapter">Cap. 9</span> Dose absorvida, equivalente e efetiva</summary>
@@ -288,8 +444,11 @@
 
     <section class="section" id="simulado" aria-labelledby="mock-title">
       <h2 id="mock-title">Simulado em inglês</h2>
-      <p class="lead">Sorteie quatro temas diferentes. Para cada pergunta, diga a resposta com o quadro à vista e confira o modelo depois que o tempo acabar.</p>
-      <button class="light-button" id="shuffle" type="button">Sortear quatro perguntas</button>
+      <p class="lead">Use até 3 minutos por pergunta. Reserve uns 20 segundos para dizer a ideia principal, cerca de 2 minutos para desenhar e explicar, e os segundos finais para fechar com a consequência física.</p>
+      <div class="round-picker">
+        <button class="light-button" id="professor-round" type="button">Treinar as quatro dicas</button>
+        <button class="outline-button" id="shuffle" type="button">Sortear quatro perguntas</button>
+      </div>
       <div class="practice" id="mock-card" hidden>
         <div>
           <p class="sim-position" id="mock-position" role="status"></p>
@@ -304,16 +463,9 @@
           </div>
           <p id="mock-done" role="status" hidden>Rodada concluída. Repita as duas respostas em que teve mais dificuldade.</p>
         </div>
-        <div class="timer" data-timer>
-          <span class="timer-label">Tempo de resposta</span>
-          <span class="clock" role="timer" aria-label="Tempo restante">3:00</span>
-          <div class="actions">
-            <button class="primary" data-toggle type="button">Começar</button>
-            <button class="secondary" data-reset type="button">Zerar</button>
-          </div>
-          <span class="timer-status" role="status"></span>
-        </div>
+        <div class="timer" data-timer></div>
       </div>
+      <div class="checks"><details><summary>Como corrigir sua resposta</summary><p>Confira quatro coisas: respondeu à pergunta logo no começo, colocou as setas e rótulos certos, explicou o significado da equação ou de cada peça, e terminou dentro do tempo. Se faltou algo, repita só aquela parte e então responda inteira de novo.</p></details></div>
       <noscript><p>Ative o JavaScript para usar os cronômetros e o sorteio. As lições e respostas continuam disponíveis acima.</p></noscript>
     </section>
     <footer class="sources">
@@ -325,17 +477,21 @@
       </ul>
     </footer>
   </main>
+  <template id="timer-controls">
+    <span class="timer-label">Tempo de resposta</span>
+    <span class="clock" role="timer" aria-label="Tempo restante">3:00</span>
+    <div class="actions">
+      <button class="primary" data-toggle type="button">Começar</button>
+      <button class="secondary" data-reset type="button">Zerar</button>
+    </div>
+    <span class="timer-status" role="status"></span>
+  </template>
   <script>
-    function drawTube() {
-      const canvas = document.getElementById('tube-diagram');
+    function initDrawing(id) {
+      const canvas = document.getElementById(id);
       const ctx = canvas.getContext('2d');
-      if (!ctx) return;
+      if (!ctx) return null;
       ctx.scale(2, 2);
-
-      const textColor = '#edf8f2';
-      const muted = '#c0d9cc';
-      const wire = '#86d7bd';
-      const photon = '#f4ca7a';
       function line(points, color, width = 2) {
         ctx.beginPath();
         ctx.strokeStyle = color;
@@ -353,7 +509,7 @@
           [x2, y2],
           [x2 - head * Math.cos(angle + .55), y2 - head * Math.sin(angle + .55)]], color, 3);
       }
-      function label(text, x, y, color = textColor, size = 19) {
+      function label(text, x, y, color = '#edf8f2', size = 19) {
         ctx.fillStyle = color;
         ctx.font = '600 ' + size + 'px system-ui, sans-serif';
         ctx.textAlign = 'center';
@@ -362,19 +518,31 @@
 
       ctx.strokeStyle = '#38594f';
       ctx.lineWidth = .5;
-      for (let x = 20; x < 560; x += 20) {
+      const width = canvas.width / 2;
+      const height = canvas.height / 2;
+      for (let x = 20; x < width; x += 20) {
         ctx.beginPath();
         ctx.moveTo(x, 13);
-        ctx.lineTo(x, 285);
+        ctx.lineTo(x, height - 25);
         ctx.stroke();
       }
-      for (let y = 17; y < 285; y += 20) {
+      for (let y = 17; y < height - 25; y += 20) {
         ctx.beginPath();
         ctx.moveTo(20, y);
-        ctx.lineTo(540, y);
+        ctx.lineTo(width - 20, y);
         ctx.stroke();
       }
+      return {ctx, line, arrow, label};
+    }
 
+    function drawTube() {
+      const drawing = initDrawing('tube-diagram');
+      if (!drawing) return;
+      const {ctx, line, arrow, label} = drawing;
+      const textColor = '#edf8f2';
+      const muted = '#c0d9cc';
+      const wire = '#86d7bd';
+      const photon = '#f4ca7a';
       ctx.beginPath();
       ctx.roundRect(48, 69, 464, 155, 38);
       ctx.fillStyle = '#1b483e';
@@ -405,7 +573,56 @@
       label('X-rays', 414, 282, photon, 19);
     }
 
+    function drawVessel() {
+      const drawing = initDrawing('vessel-diagram');
+      if (!drawing) return;
+      const {ctx, line, arrow, label} = drawing;
+      const water = '#86d7bd';
+      const warm = '#f4ca7a';
+      const rods = '#ffb6a6';
+      const outline = '#c0d9cc';
+
+      ctx.beginPath();
+      ctx.roundRect(169, 62, 222, 274, 57);
+      ctx.fillStyle = '#1b483e';
+      ctx.fill();
+      ctx.strokeStyle = outline;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.fillStyle = '#335a4d';
+      ctx.fillRect(222, 182, 111, 79);
+      ctx.strokeStyle = outline;
+      ctx.strokeRect(222, 182, 111, 79);
+      for (const x of [231, 240, 257, 299, 319, 326]) line([[x, 198], [x, 250]], '#a6bba7', 2);
+
+      arrow(42, 126, 191, 126, water);
+      line([[191, 126], [191, 160]], water, 3);
+      arrow(191, 160, 191, 284, water);
+      line([[191, 284], [191, 296]], water, 3);
+      arrow(191, 296, 277, 296, water);
+      arrow(277, 296, 277, 160, water);
+      line([[277, 160], [277, 141]], water, 3);
+      arrow(277, 141, 514, 141, warm);
+      arrow(247, 52, 247, 194, rods);
+      arrow(312, 52, 312, 194, rods);
+
+      line([[142, 176], [181, 176]], outline, 1);
+      line([[158, 226], [214, 226]], outline, 1);
+      line([[336, 168], [411, 168]], outline, 1);
+      line([[315, 293], [411, 293]], outline, 1);
+      label('Cold leg', 96, 110, water);
+      label('Hot leg', 470, 123, warm);
+      label('Downcomer', 86, 181, outline, 17);
+      label('Fuel assemblies', 85, 231, outline, 17);
+      label('Control rods', 280, 39, rods);
+      label('Upper plenum', 468, 175, outline, 17);
+      label('Lower plenum', 468, 300, outline, 17);
+      label('Reactor pressure vessel', 280, 359, outline, 17);
+    }
+
     function createTimer(element) {
+      const template = document.getElementById('timer-controls');
+      element.append(template.content.cloneNode(true));
       const clock = element.querySelector('.clock');
       const toggle = element.querySelector('[data-toggle]');
       const resetButton = element.querySelector('[data-reset]');
@@ -461,9 +678,11 @@
       return {reset};
     }
 
-    const timers = Array.from(document.querySelectorAll('[data-timer]'), createTimer);
     const shuffle = document.getElementById('shuffle');
+    const professorRound = document.getElementById('professor-round');
     const mockCard = document.getElementById('mock-card');
+    const mockTimer = createTimer(mockCard.querySelector('[data-timer]'));
+    document.querySelectorAll('[data-practice] [data-timer]').forEach(createTimer);
     const mockQuestion = document.getElementById('mock-question');
     const mockPosition = document.getElementById('mock-position');
     const mockAnswer = document.getElementById('mock-answer');
@@ -471,8 +690,10 @@
     const mockDone = document.getElementById('mock-done');
     const back = document.getElementById('mock-back');
     const next = document.getElementById('mock-next');
-    const questions = Array.from(document.querySelectorAll('[data-topic], #raios-x .practice'), topic => ({
-      group: topic.id === 'cap2' || !topic.id ? 'raios-x' : topic.id,
+    const relatedGroups = {cap2: 'tube', cap7: 'photons', cap10: 'reactor', cap11: 'vessel'};
+    const questions = Array.from(document.querySelectorAll('[data-practice], [data-topic]:not(#cap8)'), topic => ({
+      group: topic.dataset.practice || relatedGroups[topic.id] || topic.id,
+      professor: topic.hasAttribute('data-professor'),
       prompt: topic.querySelector('.question').textContent.trim(),
       answer: topic.querySelector('details p[lang="en"]').textContent.trim()
     }));
@@ -481,7 +702,7 @@
 
     function showQuestion() {
       const question = round[index];
-      timers[1].reset();
+      mockTimer.reset();
       mockCard.hidden = false;
       mockReveal.open = false;
       mockDone.hidden = true;
@@ -494,6 +715,14 @@
       mockQuestion.focus();
     }
 
+    function startRound(selected) {
+      round = selected;
+      index = 0;
+      showQuestion();
+    }
+    professorRound.addEventListener('click', () => {
+      startRound(questions.filter(question => question.professor));
+    });
     shuffle.addEventListener('click', () => {
       const pool = [...questions];
       for (let i = pool.length - 1; i > 0; i--) {
@@ -501,14 +730,12 @@
         [pool[i], pool[j]] = [pool[j], pool[i]];
       }
       const seen = new Set();
-      round = pool.filter(question => {
+      const selected = pool.filter(question => {
         if (seen.has(question.group)) return false;
         seen.add(question.group);
         return true;
       }).slice(0, 4);
-      index = 0;
-      shuffle.textContent = 'Sortear nova rodada';
-      showQuestion();
+      startRound(selected);
     });
     back.addEventListener('click', () => {
       if (index === 0) return;
@@ -521,7 +748,7 @@
         showQuestion();
         return;
       }
-      timers[1].reset();
+      mockTimer.reset();
       mockDone.hidden = false;
       next.hidden = true;
       mockDone.tabIndex = -1;
@@ -534,6 +761,7 @@
     window.addEventListener('hashchange', openLinkedChapter);
     openLinkedChapter();
     drawTube();
+    drawVessel();
   </script>
 </body>
 </html>

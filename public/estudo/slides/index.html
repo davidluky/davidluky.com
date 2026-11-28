@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#12342e">
+  <meta name="description" content="Leitor de PDFs para revisar os slides do EGMN 610 no celular.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>EGMN 610 | Slides no celular</title>
+  <script>
+    const slideAccessKey = (() => {
+      const parameters = new URLSearchParams(location.hash.slice(1));
+      const incoming = parameters.get('acesso');
+      if (parameters.has('acesso')) {
+        history.replaceState(null, '', location.pathname + location.search);
+      }
+      return /^[A-Za-z0-9_-]{43}$/.test(incoming || '') ? incoming : null;
+    })();
+  </script>
+  <link rel="stylesheet" href="/estudo/estudo.css">
+  <link rel="stylesheet" href="/estudo/slides/leitor.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LearningResource",
+      "name": "EGMN 610 | Slides no celular",
+      "url": "https://davidluky.com/estudo/slides/",
+      "inLanguage": ["pt-BR", "en"]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main-content">Pular para o conteúdo principal</a>
+  <header>
+    <div class="wrap top">
+      <a class="course" href="/estudo/">EGMN 610 · Estudo</a>
+      <nav aria-label="Estudo">
+        <a href="/estudo/aulas/">Aulas do zero</a>
+        <a href="/estudo/#simulado">Simulado</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" class="wrap slides-wrap" tabindex="-1">
+    <div class="hero">
+      <div>
+        <p class="eyebrow">EGMN 610 · PDFs das aulas</p>
+        <h1>Slides no celular</h1>
+        <p>Escolha uma aula para ler página por página ou salvar o PDF no aparelho.</p>
+      </div>
+    </div>
+    <p class="start" id="access-message" role="status">Carregando o leitor…</p>
+    <section class="section" id="slides-library" aria-labelledby="slides-heading" hidden>
+      <h2 id="slides-heading">Abrir uma aula</h2>
+      <div class="slide-picker">
+        <label for="slide-deck">Capítulo e parte</label>
+        <select id="slide-deck"></select>
+        <button type="button" class="light-button" id="slide-open">Ler slides</button>
+      </div>
+      <p class="source-note">O capítulo 8 ficou fora das aulas. Para dose e efeitos da radiação, a <a href="/estudo/aulas/#cap-9">revisão do capítulo 9</a> está disponível no guia.</p>
+      <p id="slide-status" class="reader-status" role="status"></p>
+    </section>
+    <section class="reader" id="slide-reader" aria-labelledby="reader-title" hidden>
+      <div class="reader-heading">
+        <h2 id="reader-title" tabindex="-1"></h2>
+        <a id="slide-download" class="outline-button download" download>Salvar PDF</a>
+      </div>
+      <div class="reader-controls" id="reader-controls">
+        <button type="button" class="outline-button" id="slide-prev">Anterior</button>
+        <label for="slide-page" class="reader-page-label">Página <input id="slide-page" type="number" inputmode="numeric" min="1" step="1"></label>
+        <span id="slide-total"></span>
+        <button type="button" class="outline-button" id="slide-next">Próxima</button>
+        <button type="button" class="outline-button" id="slide-zoom" aria-pressed="false">Ampliar</button>
+      </div>
+      <div id="slide-frame" class="slide-frame">
+        <canvas id="slide-canvas" role="img" aria-label="Página dos slides"></canvas>
+      </div>
+      <p class="source-note" id="zoom-tip">Para ver fórmulas em detalhe, toque em Ampliar e deslize para os lados.</p>
+    </section>
+    <noscript><p>Ative o JavaScript para abrir seus PDFs no leitor.</p></noscript>
+    <footer class="sources"><p>Slides originais das aulas da VCU, em cópias otimizadas para este leitor pessoal.</p></footer>
+  </main>
+  <script type="module" src="/estudo/slides/leitor.mjs"></script>
+</body>
+</html>

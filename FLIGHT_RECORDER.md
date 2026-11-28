@@ -2,6 +2,16 @@
 
 Chronological log of the portfolio quality pass. Newest session appended at top of each section.
 
+## 2026-11-28 — Mobile reader for EGMN 610 slides
+
+Added a [slide reader](/estudo/slides/) for the locally available original
+lecture decks. The 17 optimized PDFs retain all 433 pages in the original order.
+Only encrypted deck data is stored in the public repository and on the site.
+The personal link unlocks it in the browser, where the user can page through,
+zoom or save a PDF. The locally archived Chapter 9 recording supports the
+existing dose review. Its original PDF was unavailable in the local archive.
+The Node 24 release gate passed, including 72 tests and static site validation.
+
 ## 2026-11-27 — EGMN 610 chapter lessons
 
 Added [Aulas do zero](https://davidluky.com/estudo/aulas/) with 69 original

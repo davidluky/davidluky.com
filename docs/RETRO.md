@@ -1,5 +1,12 @@
 # Retro
 
+## 2026-11-28 — Mobile access to course files
+
+One compact PDF per lecture keeps mobile downloads manageable. Verify the
+decoded PDF and rendered pages before publishing and keep the private access
+key out of the repository. Use the existing study lesson when an original
+course deck is absent.
+
 ## 2026-11-27 — Beginner course coverage
 
 Give the student an entry point at the current chapter and keep a complete

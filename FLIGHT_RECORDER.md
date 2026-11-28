@@ -2,6 +2,16 @@
 
 Chronological log of the portfolio quality pass. Newest session appended at top of each section.
 
+## 2026-11-28 — Oral exam hints and final study plan
+
+Rechecked exam references across the 24 archived recordings and the Canvas
+announcement. Kept the four oral priorities and added separately marked review
+points on mass precision, fission power, moderator ratio, and reactivity units.
+The plan starts with the student's completed chapters 1 and 2 and uses the slide
+reader and practice cards through Monday. The mixed round uses three questions
+and the priority round still covers all four topics. Mobile browser checks
+passed both rounds and opened the linked fission-power practice card.
+
 ## 2026-11-28 — Original EGMN 610 Chapter 9 slides
 
 Retrieved the 18-page Lec09 PDF from Canvas file 20475547 and added its exact

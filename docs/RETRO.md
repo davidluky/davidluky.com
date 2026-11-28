@@ -1,5 +1,11 @@
 # Retro
 
+## 2026-11-28 — Study plan and oral format
+
+Check the announcement and the immediate caption context before calling a
+lecture topic an oral hint. Refresh dated study steps when the student reports
+progress. Use the practice count from the announcement for the mixed round.
+
 ## 2026-11-28 — Canvas reconciliation
 
 The date in Canvas Files can change while the PDF bytes stay the same. Compare

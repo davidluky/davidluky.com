@@ -97,7 +97,7 @@ button { border: 1px solid transparent; border-radius: 8px; padding: .44rem .7re
 .secondary:hover { background: #31594d; }
 .light-button { color: white; background: var(--green); }
 .light-button:hover { background: #1e6d59; }
-.schedule { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; margin-top: 1rem; }
+.schedule { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin-top: 1rem; }
 .schedule h3 { margin-bottom: .35rem; }
 .duration { color: var(--green); font-weight: 750; margin: 0; }
 .topics { display: grid; gap: .55rem; margin-top: 1rem; }

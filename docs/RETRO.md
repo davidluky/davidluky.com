@@ -1,5 +1,11 @@
 # Retro
 
+## 2026-11-28 — Canvas reconciliation
+
+The date in Canvas Files can change while the PDF bytes stay the same. Compare
+the current Modules list and the actual file digest before replacing an
+archived deck, and keep the existing personal access link when adding a deck.
+
 ## 2026-11-28 — Mobile access to course files
 
 One compact PDF per lecture keeps mobile downloads manageable. Verify the

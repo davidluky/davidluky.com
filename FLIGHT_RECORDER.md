@@ -2,6 +2,15 @@
 
 Chronological log of the portfolio quality pass. Newest session appended at top of each section.
 
+## 2026-11-28 — Original EGMN 610 Chapter 9 slides
+
+Retrieved the 18-page Lec09 PDF from Canvas file 20475547 and added its exact
+bytes to the existing encrypted slide library, bringing it to 18 decks and
+451 pages. The 24 recordings in Modules match 23 archived SRT files and the
+timestamped Lec09 transcript. The recently dated Lec06 part 2 PDF matched the
+archived original by SHA-256. All 18 decks opened in PDF.js and the release
+gate passed its 72 tests and static site validation.
+
 ## 2026-11-28 — Mobile reader for EGMN 610 slides
 
 Added a [slide reader](/estudo/slides/) for the locally available original

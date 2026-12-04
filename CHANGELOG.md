@@ -2,6 +2,18 @@
 
 All notable changes to davidluky.com are documented here.
 
+## [2026-12-04] — Dependency and security audit
+
+### Security
+- Astro 7.2.10 → 7.4.14, which closes four moderate advisories. The site is
+  static and used none of the affected features, so visitors were not exposed.
+  `npm audit` reports 0 vulnerabilities.
+
+### Fixed
+- The eBay deletion endpoint answered 500 to a JSON body of `null`. It now
+  answers 4xx like any other invalid payload. Regression test in
+  `tests/worker-ebay.test.ts`.
+
 ## [2026-09-23] — Matheus gate fix
 
 ### Security

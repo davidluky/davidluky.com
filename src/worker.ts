@@ -423,6 +423,7 @@ function requestMediaType(request: Request): string {
 }
 
 function isEbayDeletionPayload(value: unknown): value is EbayDeletionPayload {
+  if (!value || typeof value !== "object") return false;
   const payload = value as Partial<EbayDeletionPayload>;
   const metadata = payload.metadata;
   const notification = payload.notification;

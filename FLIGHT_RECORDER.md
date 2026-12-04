@@ -2,6 +2,15 @@
 
 Chronological log of the portfolio quality pass. Newest session appended at top of each section.
 
+## 2026-12-04 — Dependency and security audit
+
+David asked for a full audit: update every dependency with a known
+vulnerability, run the security review on the whole project and fix what it
+flags. Astro went to 7.4.14 (four moderate advisories, none reachable on a
+static site). The review read the Worker, the Matheus gate, the scripts, the
+pages and the git history. The gate, the session cookie and the eBay signature
+check held. Fixed here: a `null` JSON body no longer crashes the eBay endpoint.
+
 ## 2026-12-04 — Study pages removed
 
 David approved deleting the study pages too. Removed `public/estudo/` (46 files,

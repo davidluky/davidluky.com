@@ -217,6 +217,22 @@ describe("eBay deletion notifications", () => {
     expect(response.headers.get("cache-control")).toBe("no-store");
   });
 
+  it("answers 4xx, not a crash, when the JSON body is null", async () => {
+    const response = await worker.fetch(
+      new Request("https://davidluky.com/ebay/deletion", {
+        method: "POST",
+        headers: {
+          "content-type": "application/json",
+          "x-ebay-signature": signatureHeader("null-body"),
+        },
+        body: "null",
+      }),
+      makeEnv(),
+    );
+    expect(response.status).toBeGreaterThanOrEqual(400);
+    expect(response.status).toBeLessThan(500);
+  });
+
   it("rejects an implausible key id before any eBay call", async () => {
     const fetchMock = vi.fn();
     vi.stubGlobal("fetch", fetchMock);

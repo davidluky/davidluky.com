@@ -42,9 +42,6 @@ function relative(filePath) {
 walk(root, (filePath) => {
   if (!sourceExtensions.has(path.extname(filePath))) return;
 
-  // PDF.js includes literal legacy character mappings used to resolve font names.
-  if (relative(filePath) === "public/estudo/slides/vendor/pdf.worker.min.mjs") return;
-
   const text = readText(filePath);
   for (const pattern of mojibakePatterns) {
     if (pattern.test(text)) {

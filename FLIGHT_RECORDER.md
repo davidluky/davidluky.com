@@ -2,6 +2,14 @@
 
 Chronological log of the portfolio quality pass. Newest session appended at top of each section.
 
+## 2026-12-04 — Study pages removed
+
+David approved deleting the study pages too. Removed `public/estudo/` (46 files,
+98 MB: guide, lessons, timer, slide reader and encrypted decks) and the two build
+exceptions that existed only for it, in `scripts/validate-site.mjs` and
+`tsconfig.json`. The files remain in git history up to `f3d327b`. 72 tests and
+the static validation passed.
+
 ## 2026-12-04 — Study tab removed from the navigation
 
 David asked to take the Study / Estudo tab off the site. Removed the link from

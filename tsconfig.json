@@ -1,4 +1,3 @@
 {
-  "extends": "astro/tsconfigs/strict",
-  "exclude": ["dist", "public/estudo/slides/vendor/**"]
+  "extends": "astro/tsconfigs/strict"
 }

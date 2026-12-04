@@ -2,6 +2,15 @@
 
 Chronological log of the portfolio quality pass. Newest session appended at top of each section.
 
+## 2026-12-04 — Study tab removed from the navigation
+
+David asked to take the Study / Estudo tab off the site. Removed the link from
+the desktop and mobile navigation and its two strings. The pages under
+`/estudo/` stay published at their direct address; removing them was not
+requested. The release gate stopped on a new critical `cross-spawn` advisory,
+cleared by `npm audit fix` (lockfile only). 72 tests and the static validation
+passed.
+
 ## 2026-11-28 — Oral exam hints and final study plan
 
 Rechecked exam references across the 24 archived recordings and the Canvas
